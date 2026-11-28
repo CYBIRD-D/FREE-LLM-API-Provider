@@ -1,7 +1,7 @@
 # Free LLM API Provider
 
 [**English**](./readme.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [Português (Brasil)](./README.pt-BR.md)
-> Last reviewed: **2026-11-13** 
+> Last reviewed: **2026-11-28** 
 
 This directory tracks **free LLM inference APIs**, their account requirements and rate limits (including CN providers).  
 
@@ -131,7 +131,7 @@ You may also want to read my other posts:
 ---
 
 ### Google Gemini / Gemma 4
-> Last checked: **2026-11-13**
+> Last checked: **2026-11-28**
 
 - [Free-tier model pricing](https://ai.google.dev/gemini-api/docs/pricing) · [Rate limits](https://ai.google.dev/gemini-api/docs/rate-limits) · [Your project's limits in AI Studio](https://aistudio.google.com/rate-limit)
 - Endpoint: `https://generativelanguage.googleapis.com`
@@ -143,7 +143,7 @@ You may also want to read my other posts:
 
 | Model                     | Requests/minute (RPM) | Tokens/minute (TPM) | Requests/day (RPD) |
 |---------------------------|---------------------------|--------------------------|-----------------|
-| Gemini 2.5~3.8   Flash    | 5             | 250k                     | 20              |
+| Gemini 2.5~3.8 Flash & 4 Hydrogen    | 5             | 250k                     | 20              |
 | Gemini 2.5 Flash Lite     | 10                        | 250k                     | 20              |
 | Gemini 3.1/3.5 Flash Lite     | 15                        | 250k                     | 500             |
 | **Gemma 4 26B/31B**           | **30**                        | **16k**             | **14.4K**            |
@@ -338,7 +338,7 @@ Off-peak pricing applies to eligible models outside **12:00–18:00 UTC on weekd
 -------
 
 ### Groq
-> Last checked: **2026-11-13**
+> Last checked: **2026-11-28**
 
 The published free rate-limits table includes GPT-OSS 20B/120B and Qwen3.8 27B. Your account may have different limits.
 
@@ -382,7 +382,7 @@ Endpoint: https://api.cerebras.ai
 ---------
 
 ### OpenRouter
-> Last checked: **2026-11-13** </br>
+> Last checked: **2026-11-28** </br>
 
 https://openrouter.ai/collections/free-models </br>
 https://openrouter.ai/pricing </br>
@@ -499,8 +499,8 @@ Models list </br>
 
 
 ### Cohere
-> Last web updated: **2026-06-09**</br>
-> Last Check: **2026-11-13** </br>
+> Last web updated: **2026-08-27**</br>
+> Last Check: **2026-11-28** </br>
 
 https://docs.cohere.com/docs/rate-limits
 
@@ -528,7 +528,7 @@ Endpoint: https://api.cohere.ai/compatibility
 
 ### Z.ai (GLM-4.5/4.7-Flash)
 
-> Last Check: **2026-11-13** </br>
+> Last Check: **2026-11-28** </br>
 
 https://docs.z.ai/guides/overview/pricing </br>
 
@@ -575,17 +575,14 @@ Endpoint: https://api.mistral.ai
 
 ### SambaNova
 
-> Last checked: **2026-10-30**
+> Last checked: **2026-11-28**
 
 https://docs.sambanova.ai/docs/en/models/rate-limits#free-tier
 
 
 | Model                                | Requests/Minute |  Requests/Day | Tokens/Day |
 |--------------------------------------|-----------------|---------------|------------|
-| DeepSeek-V3.1                        | 20               |  20          |  200k        |
-| Meta-Llama-3.3-70B-Instruct          | 20               |  20          |  200k        |
 | gpt-oss-120b                         | 20               |  20          |  200k        |
-| DeepSeek-V3.2                        | 20               |  20          |  200k        |
 | gemma-4-31B-it                       | 20               |  20          |  200k        |
 
 -----------
