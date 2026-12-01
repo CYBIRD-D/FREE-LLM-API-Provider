@@ -33,9 +33,9 @@ Free quotas and model catalogs can change.
 
 
 You may also want to read my other posts: 
-- [**How to Choose Your LLM For Translation?**](https://github.com/CYBIRD-D/How-to-Choose-your-LLM-Model-for-translation/tree/main)
-- [**Local LLMs Collection For Translation**](https://github.com/CYBIRD-D/Local-LLMs-Collection-For-Translation/tree/main)
-- [**LLM Timeline**](https://github.com/CYBIRD-D/AI-Model-LLM-Timeline)
+- [How to Choose Your LLM For Translation?](https://github.com/CYBIRD-D/How-to-Choose-your-LLM-Model-for-translation/tree/main)
+- [Local LLMs Collection For Translation](https://github.com/CYBIRD-D/Local-LLMs-Collection-For-Translation/tree/main)
+- [**LLM Timeline**](https://cybird-d.github.io/AI-Model-LLM-Timeline)
 - [**LLM API Price Tracker**](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)
 ---------
 
