@@ -1,7 +1,7 @@
 # Free LLM API Provider
 
 [**English**](./readme.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [Português (Brasil)](./README.pt-BR.md)
-> Last reviewed: **2026-11-28** 
+> Last reviewed: **2026-12-10** 
 
 This directory tracks **free LLM inference APIs**, their account requirements and rate limits (including CN providers).  
 
@@ -61,7 +61,7 @@ You may also want to read my other posts:
   - [Cohere](#cohere)
   - [★Z.ai (GLM-4.5/4.7-Flash)](#zai-glm-4547-flash)
   - [~~GitHub Models~~](#github)
-  - [★Mistral](#mistral)
+  - [~~Mistral~~](#mistral)
   - [SambaNova](#sambanova)
   - [AionLabs](#aionlabs)
   - [SKT](#skt)
@@ -84,14 +84,16 @@ You may also want to read my other posts:
 
 ## Global Platform
 
+AMD Radeon Cloud Token Factory and Index-Translate are intentionally listed in both Global and CN sections because they serve users in mainland China and overseas. Each pair refers to the same service and quota rules; access remains subject to account and network conditions.
+
 ### AMD Radeon Cloud Token Factory (China site)
-> Last checked: **2026-11-13**   
+> Last checked: **2026-12-10**   
 > **Free shared-model API with a daily renewable usage cap**
 
 - **Official links:** [Token Factory console](https://developer.amd.com.cn/radeon/tokenfactory) · [Documentation](https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/) · [Rate limits](https://amd-aim.github.io/radeon-cloud-docs/api/rate-limits/) · [Usage and quota](https://amd-aim.github.io/radeon-cloud-docs/api/usage/) · [Terms](https://amd-aim.github.io/radeon-cloud-docs/api/terms/)
 - **API base URL (OpenAI-compatible):** `https://developer.amd.com.cn/radeon/api/v1`. Also supports Anthropic-compatible Messages requests. No GPU instance needed.
 - **Free quota:** Resets **daily at 00:00 Beijing time (UTC+8)**. Usage is metered in **pts (points)**, *not* USD, GPU cloud credits, or a fixed number of tokens. 
-  - **Daily pts limits vary by account and can change**; the official 10-pt example is **not a guaranteed allowance**. (Usually 1 pt) <br>
+  - **Daily pts limits vary by account and can change**; the official 10-pt example is **not a guaranteed allowance**. (often 1 pt in practice; not guaranteed) <br>
 
 - **Typical rate limits (not guaranteed):** **20 RPM/account** at the gateway, **30 RPM/API key** at admission, and **8 concurrent requests/API key**
 
@@ -99,19 +101,23 @@ You may also want to read my other posts:
 
 <summary>Models&Price(expand to see)</summary> 
 
-| Model                       |  Input | Output | **1 pt's Tokens（input:output = 1:1）** |
-| ---------------------------- | ----: | ---: | -------------------------------: |
-| DeepSeek-V4-Flash            |  0.14 | 0.28 |                        **4.76M** |
-| DeepSeek-V4-Flash-Vision-Exp |  0.14 | 0.28 |                        **4.76M** |
-| DeepSeek-V4.1-Flash          |  0.28 | 0.56 |                        **2.38M** |
-| Qwen3.8-Flash-Next           |  0.14 | 0.28 |                        **4.76M** |
-| Qwen3.8-27B                  | 0.035 | 0.07 |                       **19.05M** |
-| GLM-5.3-Flash                |  0.28 | 0.56 |                        **2.38M** |
-| MiMo-V2.6-Flash              |  0.14 | 0.28 |                        **4.76M** |
-| MiniCPM5-2B                  | 0.035 | 0.07 |                       **19.05M** |
-| MiniCPM-V-4.7-1B             | 0.035 | 0.07 |                       **19.05M** |
-| MiniCPM-V-4.7-35B-A3B        | 0.035 | 0.07 |                       **19.05M** |
-| Gemma-4-31B-IT               | 0.035 |  0.07 |                **19.05M**        |
+| Model | Input (pts/1M tokens) | Output (pts/1M tokens) | 1 pt ≈ total tokens (I:O = 1:1) |
+|---|---:|---:|---:|
+| DeepSeek-V4-Flash | 0.14 | 0.28 | **4.76M** |
+| DeepSeek-V4.1-Flash | 0.28 | 0.56 | **2.38M** |
+| Qwen3.8-27B | 0.035 | 0.07 | **19.05M** |
+| Qwen4-35B-A3B | 0.035 | 0.07 | **19.05M** |
+| Qwen3.8-Flash-Next | 0.03666 | 0.07333 | **18.18M** |
+| Inkling-2-Mini | 0.035 | 0.07 | **19.05M** |
+| GLM-5.3-Flash | 0.14 | 0.28 | **4.76M** |
+| MiMo-V2.6-Flash | 0.14 | 0.28 | **4.76M** |
+| MiniCPM5-2B | 0.035 | 0.07 | **19.05M** |
+| MiniCPM-V-4.7-1B | 0.035 | 0.07 | **19.05M** |
+| MiniCPM-V-4.7-35B-A3B | 0.035 | 0.07 | **19.05M** |
+| Gemma-4-31B-IT | 0.035 | 0.07 | **19.05M** |
+| Hy4-flash | 0.14 | 0.28 | **4.76M** |
+
+Rates: [official model catalog](https://amd-aim.github.io/radeon-cloud-docs/models/overview/) (December 6, 2026). Retired DeepSeek-V4-Flash-Vision-Exp is excluded. Current availability is determined by `GET /v1/models`; estimates exclude cached input.
 
 
 </details>
@@ -131,11 +137,11 @@ You may also want to read my other posts:
 ---
 
 ### Google Gemini / Gemma 4
-> Last checked: **2026-11-28**
+> Last checked: **2026-12-10**
 
 - [Free-tier model pricing](https://ai.google.dev/gemini-api/docs/pricing) · [Rate limits](https://ai.google.dev/gemini-api/docs/rate-limits) · [Your project's limits in AI Studio](https://aistudio.google.com/rate-limit)
 - Endpoint: `https://generativelanguage.googleapis.com`
-- **Free-tier examples confirmed on Google's pricing page:** `gemini-3.8-flash`, `gemini-3.5-flash-lite` and **Gemma 4**. Check the Free Tier column for other models.
+- **Free-tier examples confirmed on Google's pricing page:** `gemini-4-hydrogen`, `gemini-3.8-flash`, `gemini-3.5-flash-lite` and **Gemma 4**. Check the Free Tier column for other models.
 - **Not free-tier eligible:** `gemini-4-argon`, `gemini-3.1-pro-preview` (other Pro models require individual checks).
 - Google does **not** publish a single guaranteed RPM / TPM / RPD quota that applies to every free project. Limits depend on model, project and account tier and are shown in AI Studio. Previously observed numbers (e.g. 5 RPM/20 RPD) are **not universal guarantees**.
 - Limits apply **per project** (not per key); RPD quotas reset at **midnight Pacific time**. Free-tier prompts may be used to improve Google products.
@@ -169,6 +175,8 @@ Rate limits may vary by model and traffic from other users may cause throttling.
 - **Representative catalog below, not a fixed or exhaustive 55-model list.** Verify the **Free Endpoint** in the [live NVIDIA catalog](https://build.nvidia.com/models).
   - OpenAI/Google/Meta/Microsoft/NVIDIA/Mistral AI/DeepSeek/Moonshot AI/Z.ai/MiniMax etc.
 - Free endpoints are for **trial/evaluation**, check NVIDIA trial privacy terms before submitting sensitive data.
+The Free Endpoint label alone does not guarantee API access. Check the model's API Reference for an actual invocation example; some models are Playground-only. The catalog is representative, not a fully live-tested list.
+
 <details>
 
 <summary> 
@@ -185,6 +193,7 @@ deepseek-ai/deepseek-v4.1-flash
 #### Google
 google/codegemma-7b  
 google/gemma-7b  
+google/gemma-4-31b-it  
 
 #### Meta
 meta/llama2-70b  
@@ -364,25 +373,17 @@ Endpoint (OpenAI-compatible): https://api.groq.com/openai/v1
 ---------
 
 ### ~~Cerebras~~
-~~> Last checked: **2026-10-30**~~
 
-**Unusable rate limit** 5$ per account
+> Last checked: **2026-12-10**
 
-https://inference-docs.cerebras.ai/support/rate-limits</br>
-Endpoint: https://api.cerebras.ai
+**One-time trial, not a recurring free tier:** add a valid payment method to get $5 in promotional credits, expiring 30 days after activation. API and Playground access pause when credits expire or run out unless you purchase credits separately; no automatic paid enrollment.
 
-| Model                                | Requests/Minute |   Tokens/Minute | Tokens/Hour | Tokens/Day |
-|--------------------------------------|-----------------|---------------|-------------|------------|
-| gpt-oss-120b                         | 5               |  30k          | 1M          | 1M         |
-| gemma-4-31b                          | 5               |  30k          | 1M          | 1M         |
+API: `https://api.cerebras.ai` · [Pricing](https://www.cerebras.ai/pricing) · [Trial limits](https://inference-docs.cerebras.ai/support/rate-limits)
 
-
-</br>
-
----------
+---
 
 ### OpenRouter
-> Last checked: **2026-11-28** </br>
+> Last checked: **2026-12-10**
 
 https://openrouter.ai/collections/free-models </br>
 https://openrouter.ai/pricing </br>
@@ -395,6 +396,8 @@ Endpoint (OpenAI-compatible): https://openrouter.ai/api/v1
   - If you have purchased less than **`$10 credits`**, you’re limited to **`50`** `free` model **requests/Day**.
   - If you purchase at least **`$10 credits`**, the daily limit increases to **`1000`** free model requests/day. Failed requests also count. See [official limits](https://openrouter.ai/docs/api-reference/limits) for purchase thresholds.
 
+The official free-model collection clarifies that the advertised $10 purchase threshold for the higher cap actually takes effect at $9 to account for top-up fees. Negative balances block free models until credits are added. [Official free-model collection](https://openrouter.ai/collections/free-models)
+
 | Model variant (ID) | Credits purchased        | Rate limit (requests/min) | Daily limit (requests/day) |
 |--------------------|--------------------------|---------------------------|----------------------------|
 | *:free             | < $10 credits             | 20                        | 50                         |
@@ -404,99 +407,52 @@ Endpoint (OpenAI-compatible): https://openrouter.ai/api/v1
 --------
 
 ### Cloudflare
-> Official pricing page last updated: **2026-10-20** </br>
-> Last Check: **2026-11-13** </br>
 
+> Last checked: **2026-12-10**
 
-https://developers.cloudflare.com/workers-ai/platform/pricing/#llm-model-pricing </br>
-https://developers.cloudflare.com/workers/platform/pricing/ </br>
-- Workers Free: **10,000 Neurons/day** (resets 00:00 UTC); paid overage **$0.011 per 1,000 Neurons**. </br>
-> "Neurons are our way of measuring AI outputs across different models, representing the GPU compute needed to perform your request. Our serverless model allows you to pay only for what you use without having to worry about renting, managing, or scaling GPUs."
+**Official links:** [Pricing](https://developers.cloudflare.com/workers-ai/platform/pricing/#llm-model-pricing) · [Rate limits](https://developers.cloudflare.com/workers-ai/platform/limits/) · [Catalog](https://developers.cloudflare.com/workers-ai/models/) · [November 20 retirements](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/) · [AI Gateway billing](https://developers.cloudflare.com/ai-gateway/features/unified-billing/)
 
-**Billing requirement:** Certain Kimi, DeepSeek V4/V4.1 and GLM-5.x APIs require Workers Paid or prepaid AI Gateway credits **even with unused free Neurons**. Listed models are not all available without a billing method.
+- **Workers Free:** 10,000 Neurons/day, resetting at 00:00 UTC. Requests stop when the allowance is exhausted. Workers Paid (from $5/month) includes the same allowance; additional usage costs $0.011 per 1,000 Neurons.
+- **Paid access required:** GLM-5.3, DeepSeek V4.1 Flash 1017 and Inkling 2 Small require Workers Paid or prepaid AI Gateway credits even with free Neurons remaining. Text generation defaults to 300 RPM; paid-only models allow 20 RPM with standard billing or 50 RPM via prepaid AI Gateway. Do not assume prepaid billing uses free Neurons first.
+- Models scheduled for retirement on November 20, 2026 are excluded even if older prices remain in the official table. Check the live catalog for actual availability.
 
-Models list </br>
-- Llama
-    - Llama2-7b
-    - Llama3.1-8b/70b
-    - Llama3.2-1b/3b/11b(vision)
-    - Llama4-scout-17b-16e
-- Qwen
-    - qwq-32b
-    - qwen2.5-coder-32b
-    - **qwen3-30b-a3b**
-    - **qwen3.8-27b**
-- Mistral
-    - Mistral-7b-intruct-v0.1
-    - Mistral-small-3.1b-24b
-- deepseek-r1-distill-qwen-32b
-- Gemma
-  - gemma-3-12b
-  - **gemma-4-26B-A4B**
-  - gemma-sea-lion-v4-27b-it
-- granite-4.0-h-micro
-- **glm-4.7-flash**
-- **nemotron-3-120b-a12b**
-    
- <details>
-  <summary>Full list with token cost</summary>  
-   
-> Pricing page updated October 20, 2026 (reviewed October 30)
->
-> Unit: USD per 1M tokens
->
-> Ranking method: `Combined = Input + Output`
->
-> Free allocation: 10,000 Neurons per day
->
-> Free Tokens/day assumes an Input : Output token ratio of `1 : 1.3`.
->
-> Free-token estimates use Neurons-per-token rates rather than rounded USD prices; for billing-gated models these are **illustrative, not free account entitlements**.
->
-> Cached input is excluded from the free-token calculation.
->
-> Identical models from the same family are merged only when their pricing and relevant notes are identical.
+<details>
+<summary>Model prices and daily token estimates</summary>
+
+USD per million tokens; Combined = input + output. Estimates use official Neuron rates at I:O = 1:1.3, excluding cached input discounts. Paid-only model estimates are illustrative, **not free-account entitlements**. Identically priced variants with the same conditions are grouped.
 
 | Rank | Provider | Model | Input | Output | Combined | 10K Neurons ≈ Tokens/day (I:O = 1:1.3) | Notes |
 |---:|---|---|---:|---:|---:|---:|---|
-| 1 | IBM | Granite 4.0 H Micro | $0.017 | $0.112 | **$0.129** | **~1.560M** | — |
-| 2 | Meta | Llama 3.2 1B Instruct | $0.027 | $0.201 | **$0.228** | **~878K** | — |
-| 3 | Mistral | Mistral 7B Instruct v0.1 | $0.110 | $0.190 | **$0.300** | **~708K** | — |
-| 4 | Meta | Llama 3.2 3B Instruct | $0.051 | $0.335 | **$0.386** | **~520K** | — |
-| 5 | Qwen | Qwen3 30B-A3B FP8 | $0.051 | $0.335 | **$0.386** | **~520K** | — |
-| 6 | Meta | Llama 3/3.1 8B Instruct AWQ | $0.123 | $0.266 | **$0.389** | **~539K** | Identical pricing; merged |
-| 7 | Google | Gemma 4 26B-A4B IT | $0.100 | $0.300 | **$0.400** | **~516K** | — |
-| 8 | Meta | Llama 3.1 8B Instruct FP8 Fast | $0.045 | $0.384 | **$0.429** | **~465K** | — |
-| 9 | Meta | Llama 3.1 8B Instruct FP8 | $0.152 | $0.287 | **$0.439** | **~482K** | — |
-| 10 | Z.AI | GLM-4.7 Flash | $0.060 | $0.400 | **$0.460** | **~435K** | — |
-| 11 | OpenAI | GPT-OSS 20B | $0.200 | $0.300 | **$0.500** | **~429K** | — |
-| 12 | Meta | Llama Guard 3 8B | $0.484 | $0.030 | **$0.514** | **~484K** | Safety classifier; not a general-purpose chat LLM |
-| 13 | Meta | Llama 3.2 11B Vision Instruct | $0.049 | $0.676 | **$0.725** | **~273K** | Vision-capable |
-| 14 | Google | Gemma 3 12B IT | $0.345 | $0.556 | **$0.901** | **~237K** | — |
-| 15 | AI Singapore | Gemma SEA-LION v4 27B IT | $0.351 | $0.555 | **$0.906** | **~236K** | — |
-| 16 | Mistral | Mistral Small 3.1 24B Instruct | $0.351 | $0.555 | **$0.906** | **~236K** | — |
-| 17 | OpenAI | GPT-OSS 120B | $0.350 | $0.750 | **$1.100** | **~191K** | — |
-| 18 | Meta | Llama 3/3.1 8B Instruct | $0.282 | $0.827 | **$1.109** | **~187K** | Identical pricing; merged |
-| 19 | Meta | Llama 4 Scout 17B-16E Instruct | $0.270 | $0.850 | **$1.120** | **~184K** | — |
-| 20 | Qwen | QwQ 32B | $0.660 | $1.000 | **$1.660** | **~129K** | — |
-| 21 | Qwen | Qwen2.5 Coder 32B Instruct | $0.660 | $1.000 | **$1.660** | **~129K** | — |
-| 22 | DeepSeek | DeepSeek V4 Flash 0731 | $0.440 | $1.320 | **$1.760** | **~117K** | Cached input $0.014; paid billing method required |
-| 23 | NVIDIA | Nemotron 3 120B-A12B | $0.500 | $1.500 | **$2.000** | **~103K** | — |
-| 24 | Meta | Llama 3.1/3.3 70B Instruct FP8 Fast | $0.293 | $2.253 | **$2.546** | **~78.5K** | Identical pricing; merged |
-| 25 | Moonshot AI | Kimi K2.5 | $0.600 | $3.000 | **$3.600** | **~56.2K** | Cached input $0.100 |
-| 26 | Qwen | Qwen3.8 27B | $0.450 | $3.200 | **$3.650** | **~54.9K** | — |
-| 27 | Moonshot AI | Kimi K2.6 | $0.950 | $4.000 | **$4.950** | **~41.1K** | Cached input $0.160; paid billing method required |
-| 28 | Moonshot AI | Kimi K2.7 Code | $0.950 | $4.000 | **$4.950** | **~41.1K** | Cached input $0.190; paid billing method required |
-| 29 | DeepSeek | DeepSeek V4 Pro 0813 | $1.320 | $3.960 | **$5.280** | **~39.1K** | Cached input $0.044; paid billing method required |
-| 30 | DeepSeek | DeepSeek R1 Distill Qwen 32B | $0.497 | $4.881 | **$5.378** | **~37.0K** | — |
-| 31 | Z.AI | GLM-5.2 | $1.400 | $4.400 | **$5.800** | **~35.5K** | Cached input $0.260; paid billing method required |
-| 32 | Meta | Llama 2 7B Chat FP16 | $0.556 | $6.667 | **$7.223** | **~27.4K** | — |
+| 1 | IBM | `@cf/ibm-granite/granite-4.0-h-micro` | $0.017 | $0.112 | **$0.129** | **~1.560M** | — |
+| 2 | Daily | `@cf/daily-co/phonellm-mini-alpha-2` | $0.060 | $0.240 | **$0.300** | **~680K** | Phone-agent model |
+| 3 | Mistral | `@cf/mistral/mistral-7b-instruct-v0.1` | $0.110 | $0.190 | **$0.300** | **~708K** | — |
+| 4 | Meta | `@cf/meta/llama-3.1-8b-instruct-awq`<br>`@cf/meta/llama-3-8b-instruct-awq` | $0.123 | $0.266 | **$0.389** | **~539K** | Identical rates; grouped |
+| 5 | Google | `@cf/google/gemma-4-26b-a4b-it` | $0.100 | $0.300 | **$0.400** | **~516K** | — |
+| 6 | Meta | `@cf/meta/llama-3.1-8b-instruct-fp8-fast` | $0.045 | $0.384 | **$0.429** | **~465K** | — |
+| 7 | Z.ai | `@cf/zai-org/glm-4.7-flash` | $0.060 | $0.400 | **$0.460** | **~435K** | — |
+| 8 | OpenAI | `@cf/openai/gpt-oss-20b` | $0.200 | $0.300 | **$0.500** | **~429K** | — |
+| 9 | Meta | `@cf/meta/llama-guard-3-8b` | $0.484 | $0.030 | **$0.514** | **~484K** | Safety classifier |
+| 10 | Meta | `@cf/meta/llama-3.2-11b-vision-instruct` | $0.049 | $0.676 | **$0.725** | **~273K** | Vision-capable |
+| 11 | Google | `@cf/google/gemma-3-12b-it` | $0.345 | $0.556 | **$0.901** | **~237K** | — |
+| 12 | AI Singapore | `@cf/aisingapore/gemma-sea-lion-v4-27b-it` | $0.351 | $0.555 | **$0.906** | **~236K** | — |
+| 13 | Mistral | `@cf/mistralai/mistral-small-3.1-24b-instruct` | $0.351 | $0.555 | **$0.906** | **~236K** | — |
+| 14 | OpenAI | `@cf/openai/gpt-oss-120b` | $0.350 | $0.750 | **$1.100** | **~191K** | — |
+| 15 | Meta | `@cf/meta/llama-3.1-8b-instruct`<br>`@cf/meta/llama-3-8b-instruct` | $0.282 | $0.827 | **$1.109** | **~187K** | Identical rates; grouped |
+| 16 | Meta | `@cf/meta/llama-4-scout-17b-16e-instruct` | $0.270 | $0.850 | **$1.120** | **~184K** | — |
+| 17 | Thinking Machines | `@cf/thinkingmachines/inkling-2-small` | $0.300 | $1.000 | **$1.300** | **~158K** | Cached input $0.100; Paid billing required |
+| 18 | DeepSeek | `@cf/deepseek-ai/deepseek-v4.1-flash-1017` | $0.300 | $1.200 | **$1.500** | **~136K** | Cached input $0.006; Paid billing required |
+| 19 | Qwen | `@cf/qwen/qwen2.5-coder-32b-instruct` | $0.660 | $1.000 | **$1.660** | **~129K** | — |
+| 20 | Meta | `@cf/meta/llama-3.1-70b-instruct-fp8-fast`<br>`@cf/meta/llama-3.3-70b-instruct-fp8-fast` | $0.293 | $2.253 | **$2.546** | **~78.5K** | Identical rates; grouped |
+| 21 | Moonshot AI | `@cf/moonshotai/kimi-k2.5` | $0.600 | $3.000 | **$3.600** | **~56.2K** | Cached input $0.100 |
+| 22 | Qwen | `@cf/qwen/qwen3.8-27b` | $0.450 | $3.200 | **$3.650** | **~54.9K** | — |
+| 23 | Z.ai | `@cf/zai-org/glm-5.3` | $1.400 | $4.400 | **$5.800** | **~35.5K** | Cached input $0.260; Paid billing required |
+| 24 | Meta | `@cf/meta/llama-2-7b-chat-fp16` | $0.556 | $6.667 | **$7.223** | **~27.4K** | — |
 
- </details>
+</details>
 
+**Specialized extraction models (input-only billing):** Clairic costs $0.240 per million input tokens (21,818 Neurons/M, about 458K input tokens per 10K Neurons) since December 1, 2026; Clairic Flash costs $0.100 (9,091 Neurons/M, about 1.10M). These are not general chat models; the 1:1.3 estimate does not apply.
 
----------
-
+---
 
 ### Cohere
 > Last web updated: **2026-08-27**</br>
@@ -554,31 +510,23 @@ Endpoint: https://api.z.ai/api/paas/v4
 
 ---------
 
-### Mistral
-> Last checked: **2026-10-30**
+### ~~Mistral~~
 
-[Official rate-limit guide](https://docs.mistral.ai/admin/billing-usage/usage-limits) · [Explanation](https://help.mistral.ai/en/articles/698531-why-am-i-hitting-api-rate-limits-and-how-do-i-increase-them)
+> Last checked: **2026-12-10**
 
-Free-mode limits depend on the **organization and model**. The old numeric cap below is a historical community report, **not a guaranteed free-tier entitlement**.    
-Check **Admin Panel → API → Limits**.
+**No regular free model API.** Free mode provides Vibe and Studio trial usage, not general model API usage. Without an eligible plan or pay-as-you-go, model requests return HTTP 402 (code 2314). Enable prepaid pay-as-you-go or an eligible plan. The old free API quota is no longer applicable.
 
+API: `https://api.mistral.ai` · [Usage and limits](https://docs.mistral.ai/admin/billing-usage/usage-limits) · [Errors](https://docs.mistral.ai/resources/error-glossary)
 
-Endpoint: https://api.mistral.ai
-
-- From community&reports; **No offcial list**
-
-| Plan / Tier         | Requests/second (RPS) | Tokens/minute (TPM) | Tokens/month      |
-|---------------------|---------------------------|--------------------------|------------------------|
-| Mistral API Free    | 1/sec                         | 500k                 | 1 billion     |
-
-----------
+---
 
 ### SambaNova
 
-> Last checked: **2026-11-28**
+> Last checked: **2026-12-10**
 
 https://docs.sambanova.ai/docs/en/models/rate-limits#free-tier
 
+The current published free tier lists the two models below.
 
 | Model                                | Requests/Minute |  Requests/Day | Tokens/Day |
 |--------------------------------------|-----------------|---------------|------------|
@@ -589,7 +537,7 @@ https://docs.sambanova.ai/docs/en/models/rate-limits#free-tier
 
 ### AionLabs
 
-> Last checked: **2026-10-30**
+> Last checked: **2026-12-10**
 
 https://www.aionlabs.ai/docs/rate-limits/
 
@@ -598,6 +546,8 @@ https://www.aionlabs.ai/docs/models/
 Endpoint: https://api.aionlabs.ai/v1
 
 **Shared free-tier caps:** 15 RPM, 20K TPM, 20K tokens/day ([official rate limits](https://www.aionlabs.ai/docs/rate-limits/)).
+
+**New accounts:** verify a payment card via Stripe (no charge; one card per free account), or top up. Until activated, API calls return `403 permission_error`. Accounts created before mandatory verification retain card-free access.
 
 | Model                                | Requests/Minute | Tokens/Day |
 |--------------------------------------|----------------- |------------|
@@ -616,6 +566,9 @@ Free Api for **A.X 4.0** (7B/72B, based on Qwen2.5) </br>
 **Korean⇌EN** </br>
 https://github.com/SKT-AI/A.X-4.0/blob/main/apis/README.md
 
+The official public test endpoint is `https://guest-api.sktax.chat/v1`, model ID `ax4`. The public guest key is in the [official authentication instructions](https://github.com/SKT-AI/A.X-4.0/blob/main/apis/README.md#authentication). Current live access was not independently tested.
+
+---
 
 ### IBM
 > Last Check: **2026-10-08** </br>
@@ -634,8 +587,10 @@ https://www.ibm.com/products/watsonx-ai/pricing
 ### Scaleway (1M free token/per account-no refresh)
 https://www.scaleway.com/en/docs/generative-apis/faq/#how-does-the-free-tier-work
 
---------
 
+New customers receive the first 1 million tokens free; billing starts at token 1,000,001. This is a one-time trial, not a recurring allowance. [Official product page](https://www.scaleway.com/en/generative-apis/).
+
+---
 
 ### ~~Together AI (certain free-endpoint:no text models now)~~ 
 ~~> Last updated: **2025-11-17**~~
@@ -663,25 +618,29 @@ https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing
 **API 地址（兼容 OpenAI）：** `https://developer.amd.com.cn/radeon/api/v1`；亦支持兼容 Anthropic Messages 的接口。
 
 - **每天多少额度：** 每日北京时间 **00:00（UTC+8）** 重置。**不同账号的 pts/天额度可能不同，也可能调整**；
-- 官方文档中的 **10 pts/天只是示例**，不能当作统一赠送额度。(一般为1pt）
+- 官方文档中的 **10 pts/天只是示例**，不能当作统一赠送额度。（实际使用中常见为 1 pt，非统一保证）
 - **pts 代表什么：** 是模型调用的**用量计算单位**，不是现金、开发者积分、GPU 算力券，也不等于固定数量的 tokens；具体模型按每百万输入/输出 tokens 等分别计量，以模型卡显示的 pts 单价为准。
 - **限流参考：** 网关通常 **20 RPM/账号**，接入层通常 **30 RPM/API Key**，每个 API Key 通常最多 **8 个并发请求**；实际还受模型后端共享容量限制。
 <details>
   <Summary>模型&价格(展开显示完整表格）</Summary>
 
-| 模型                           |  输入价格 | 输出价格 | **1 pt 可用总 Tokens（输入:输出 = 1:1）** |
-| ---------------------------- | ----: | ---: | -------------------------------: |
-| DeepSeek-V4-Flash            |  0.14 | 0.28 |                        **4.76M** |
-| DeepSeek-V4-Flash-Vision-Exp |  0.14 | 0.28 |                        **4.76M** |
-| DeepSeek-V4.1-Flash          |  0.28 | 0.56 |                        **2.38M** |
-| Qwen3.8-Flash-Next           |  0.14 | 0.28 |                        **4.76M** |
-| Qwen3.8-27B                  | 0.035 | 0.07 |                       **19.05M** |
-| GLM-5.3-Flash                |  0.28 | 0.56 |                        **2.38M** |
-| MiMo-V2.6-Flash              |  0.14 | 0.28 |                        **4.76M** |
-| MiniCPM5-2B                  | 0.035 | 0.07 |                       **19.05M** |
-| MiniCPM-V-4.7-1B             | 0.035 | 0.07 |                       **19.05M** |
-| MiniCPM-V-4.7-35B-A3B        | 0.035 | 0.07 |                       **19.05M** |
-| Gemma-4-31B-IT               | 0.035 | 0.07 |                       **19.05M** |
+| 模型 | 输入（pts/百万 Token） | 输出（pts/百万 Token） | 1 pt 可用总 Token（输入:输出＝1:1） |
+|---|---:|---:|---:|
+| DeepSeek-V4-Flash | 0.14 | 0.28 | **4.76M** |
+| DeepSeek-V4.1-Flash | 0.28 | 0.56 | **2.38M** |
+| Qwen3.8-27B | 0.035 | 0.07 | **19.05M** |
+| Qwen4-35B-A3B | 0.035 | 0.07 | **19.05M** |
+| Qwen3.8-Flash-Next | 0.03666 | 0.07333 | **18.18M** |
+| Inkling-2-Mini | 0.035 | 0.07 | **19.05M** |
+| GLM-5.3-Flash | 0.14 | 0.28 | **4.76M** |
+| MiMo-V2.6-Flash | 0.14 | 0.28 | **4.76M** |
+| MiniCPM5-2B | 0.035 | 0.07 | **19.05M** |
+| MiniCPM-V-4.7-1B | 0.035 | 0.07 | **19.05M** |
+| MiniCPM-V-4.7-35B-A3B | 0.035 | 0.07 | **19.05M** |
+| Gemma-4-31B-IT | 0.035 | 0.07 | **19.05M** |
+| Hy4-flash | 0.14 | 0.28 | **4.76M** |
+
+单价来自[官方模型目录](https://amd-aim.github.io/radeon-cloud-docs/models/overview/)（2026 年 12 月 6 日更新）。已退役的 DeepSeek-V4-Flash-Vision-Exp 不再列入。实际在线模型以 `GET /v1/models` 为准；换算不计缓存输入优惠。
 
 
 </details>
