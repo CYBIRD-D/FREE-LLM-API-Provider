@@ -2,7 +2,7 @@
 
 [English](./readme.md) | [简体中文](./README.zh-CN.md) | [**日本語**](./README.ja.md) | [Português (Brasil)](./README.pt-BR.md)
 
-> **情報の基準日：2026年11月2日。** 英語版 README の内容を日本語で整理したものです。モデルの提供状況・無料枠・キャンペーンは変更されるため、利用時には各サービスの公式サイトとアカウント画面を確認してください。
+> **情報の基準日：2026年12月10日。** 英語版 README の内容を日本語で整理したものです。モデルの提供状況・無料枠・キャンペーンは変更されるため、利用時には各サービスの公式サイトとアカウント画面を確認してください。
 
 LLM をクラウド経由で試せるサービスをまとめました。**無料で何度も使えるAPI、毎日補充される枠、初回だけのトライアル、月額0ドルでも従量課金のサービス**は別物です。登録条件、利用回数、モデル、APIエンドポイントを比較できます。
 
@@ -46,7 +46,7 @@ LLM をクラウド経由で試せるサービスをまとめました。**無�
 - [Cohere](#cohere)
 - [Z.ai](#zai)
 - [GitHub Models（サービス終了）](#github-modelsサービス終了)
-- [Mistral](#mistral)
+- [~~Mistral~~](#mistral)
 - [SambaNova](#sambanova)
 - [AionLabs](#aionlabs)
 - [SKT](#skt)
@@ -61,7 +61,7 @@ LLM をクラウド経由で試せるサービスをまとめました。**無�
 
 ### AMD Radeon Cloud Token Factory（中国向け）
 
-> **参照情報：2026年11月2日。** 中国向けサービスを例外的に掲載しています。海外からの利用可否や登録条件は保証されません。
+> **参照情報：2026年12月10日。** 中国本土と海外の双方で利用できるサービスとして掲載しています。実際の登録条件や接続状況は利用者によって異なります。
 
 **無料枠：** 共有モデルAPIの使用量が**毎日補充されるポイント（pts）制**。初回だけのトライアルではありません。
 
@@ -77,19 +77,23 @@ LLM をクラウド経由で試せるサービスをまとめました。**無�
 <details>
 <summary>モデル別のポイント消費と、1 ptで使えるトークン数を表示</summary>
 
-| モデルID | 入力（pts/100万トークン） | 出力（pts/100万トークン） | 1 ptで使える推定トークン数（入力:出力＝1:1） |
+| モデル | 入力（pts/100万トークン） | 出力（pts/100万トークン） | 1 ptあたりの合計トークン数（入力:出力＝1:1） |
 |---|---:|---:|---:|
 | DeepSeek-V4-Flash | 0.14 | 0.28 | **4.76M** |
-| DeepSeek-V4-Flash-Vision-Exp | 0.14 | 0.28 | **4.76M** |
 | DeepSeek-V4.1-Flash | 0.28 | 0.56 | **2.38M** |
-| Qwen3.8-Flash-Next | 0.14 | 0.28 | **4.76M** |
 | Qwen3.8-27B | 0.035 | 0.07 | **19.05M** |
-| GLM-5.3-Flash | 0.28 | 0.56 | **2.38M** |
+| Qwen4-35B-A3B | 0.035 | 0.07 | **19.05M** |
+| Qwen3.8-Flash-Next | 0.03666 | 0.07333 | **18.18M** |
+| Inkling-2-Mini | 0.035 | 0.07 | **19.05M** |
+| GLM-5.3-Flash | 0.14 | 0.28 | **4.76M** |
 | MiMo-V2.6-Flash | 0.14 | 0.28 | **4.76M** |
 | MiniCPM5-2B | 0.035 | 0.07 | **19.05M** |
 | MiniCPM-V-4.7-1B | 0.035 | 0.07 | **19.05M** |
 | MiniCPM-V-4.7-35B-A3B | 0.035 | 0.07 | **19.05M** |
 | Gemma-4-31B-IT | 0.035 | 0.07 | **19.05M** |
+| Hy4-flash | 0.14 | 0.28 | **4.76M** |
+
+料金は[公式モデル一覧](https://amd-aim.github.io/radeon-cloud-docs/models/overview/)（2026年12月6日更新）に基づきます。終了済みの DeepSeek-V4-Flash-Vision-Exp は除外しています。実際の提供モデルは `GET /v1/models` で確認してください。キャッシュ割引は試算に含めていません。
 
 この表は元の中国語READMEに掲載されたモデル・単価を引き継いだものです。右端は入力と出力を同量使った場合の**合計トークン数の概算**です。最新の単価や利用可能モデルは公式サイトで確認してください。
 
@@ -131,13 +135,13 @@ LLM をクラウド経由で試せるサービスをまとめました。**無�
 
 ### Google Gemini / Gemma 4
 
-> 確認日：**2026年10月30日**
+> 確認日：**2026年12月10日**
 
 **公式情報：** [モデル別料金・無料枠](https://ai.google.dev/gemini-api/docs/pricing) · [レート制限](https://ai.google.dev/gemini-api/docs/rate-limits) · [AI Studioで利用枠を確認](https://aistudio.google.com/rate-limit)
 
 **エンドポイント：** `https://generativelanguage.googleapis.com`
 
-- 元の料金表で無料枠が確認できた例は、**Gemini 3.8 Flash、Gemini 3.5 Flash-Lite、Gemma 4**です。他のモデルは公式ページの「Free Tier」欄を確認してください。
+- 元の料金表で無料枠が確認できた例は、**Gemini 4 Hydrogen、Gemini 3.8 Flash、Gemini 3.5 Flash-Lite、Gemma 4**です。他のモデルは公式ページの「Free Tier」欄を確認してください。
 - **Gemini 4 Argon と Gemini 3.1 Pro Preview** は無料枠対象外です。その他のProモデルも個別に確認が必要です。
 - 無料アカウントすべてに共通する確定的なRPM・TPM・RPDはありません。実際の上限は**モデル・プロジェクト・アカウントの利用レベル**で変わります。
 - 上限はAPIキー単位ではなく**プロジェクト単位**。1日のリクエスト枠は**米国太平洋時間の午前0時**にリセットされます。
@@ -149,7 +153,7 @@ LLM をクラウド経由で試せるサービスをまとめました。**無�
 
 | モデル | RPM | TPM | RPD |
 |---|---:|---:|---:|
-| Gemini 2.5～3.8 Flash | 5 | 250K | 20 |
+| Gemini 2.5～3.8 Flash / 4 Hydrogen | 5 | 250K | 20 |
 | Gemini 2.5 Flash-Lite | 10 | 250K | 20 |
 | Gemini 3.1/3.5 Flash-Lite | 15 | 250K | 500 |
 | Gemma 4 26B/31B | 30 | 16K | 14,400 |
@@ -173,6 +177,8 @@ LLM をクラウド経由で試せるサービスをまとめました。**無�
 - 以下は**一部のモデルを挙げた参考一覧**です。現在無料で試せるかどうかは、公式カタログの **Free Endpoint** 表示で確認してください。
 - 機密情報を送る前にデータの取扱条件も確認してください。
 
+Free Endpointと表示されてもAPIが公開されているとは限りません。各モデルのAPI Referenceで実際の呼び出し例を確認してください。Playground限定のモデルもあり、以下は全モデルの稼働を実測した一覧ではありません。
+
 <details>
 <summary>モデル一覧を開く</summary>
 
@@ -185,6 +191,7 @@ deepseek-ai/deepseek-v4.1-flash
 #### Google
 google/codegemma-7b  
 google/gemma-7b  
+google/gemma-4-31b-it  
 
 #### Meta
 meta/llama2-70b  
@@ -341,26 +348,19 @@ z-ai/glm-5.3-flash
 
 ---
 
-### Cerebras（無料利用の実用性が低い）
+### ~~Cerebras（無料利用の実用性が低い）~~
 
-> 確認日：**2026年10月30日**
+> 確認日：**2026年12月10日**
 
-**公式情報：** https://inference-docs.cerebras.ai/support/rate-limits
+**継続的な無料枠ではなく一度限りの試用です。** 有効な支払い方法を登録すると5米ドル分のクレジットが付与され、有効化から30日で失効します。使い切るか失効すると、別途購入しない限りAPIとPlaygroundは停止し、自動課金はありません。
 
-**API：** `https://api.cerebras.ai`
-
-元のREADMEでは無料枠の制限が厳しく、実用上の選択肢から外しています。過去に**アカウントあたり約5米ドルの試用枠**が記載されていましたが、現在の適用条件は管理画面で確認してください。
-
-| モデル | リクエスト/分 | トークン/分 | トークン/時 | トークン/日 |
-|--------------------------------------|-----------------|---------------|-------------|------------|
-| gpt-oss-120b                         | 5               |  30k          | 1M          | 1M         |
-| gemma-4-31b                          | 5               |  30k          | 1M          | 1M         |
+API: `https://api.cerebras.ai` · [料金](https://www.cerebras.ai/pricing) · [試用時の制限](https://inference-docs.cerebras.ai/support/rate-limits)
 
 ---
 
 ### OpenRouter
 
-> 確認日：**2026年10月30日**
+> 確認日：**2026年12月10日**
 
 **公式情報：** [無料モデル一覧](https://openrouter.ai/collections/free-models) · [料金](https://openrouter.ai/pricing) · [制限](https://openrouter.ai/docs/api-reference/limits)
 
@@ -371,6 +371,8 @@ z-ai/glm-5.3-flash
 - 購入済みクレジットが**10米ドル未満**のアカウントは**1日50リクエスト**、累計**10米ドル以上**で**1日1,000リクエスト**が目安です。
 - **失敗したリクエストもカウント対象**です。料金表示が $0 でも `:free` が付かないモデルには、別途支払い条件がある場合があります。
 
+公式の無料モデル一覧によると、10米ドル購入という名目上の条件には手数料を考慮した例外があり、上位枠は9米ドルから適用されます。残高がマイナスになると無料モデルも利用できず、入金が必要です。 [公式無料モデル一覧](https://openrouter.ai/collections/free-models)
+
 | モデルの種類（ID） | 購入済みクレジット | リクエスト/分 | リクエスト/日 |
 | --- | ---: | ---: | ---: |
 | *:free | < $10 相当の購入済みクレジット | 20 | 50 |
@@ -380,59 +382,49 @@ z-ai/glm-5.3-flash
 
 ### Cloudflare Workers AI
 
-> 料金ページの更新日：**2026年10月20日**
+> 確認日：**2026年12月10日**
 
-**公式情報：** [Workers AI モデル別料金](https://developers.cloudflare.com/workers-ai/platform/pricing/#llm-model-pricing) · [Workersプラン](https://developers.cloudflare.com/workers/platform/pricing/)
+**公式情報：** [モデル別料金](https://developers.cloudflare.com/workers-ai/platform/pricing/#llm-model-pricing) · [レート制限](https://developers.cloudflare.com/workers-ai/platform/limits/) · [モデル一覧](https://developers.cloudflare.com/workers-ai/models/) · [11月20日の提供終了](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/) · [AI Gatewayの課金](https://developers.cloudflare.com/ai-gateway/features/unified-billing/)
 
-- 無料プランには毎日**10,000 Neurons**が含まれ、**UTC 00:00**にリセットされます。Neuronは計算資源に基づく独自の計量単位で、トークン数やドルとは異なります。
-- 無料枠を超えて有料利用する場合は**1,000 Neuronsあたり $0.011**です。
-- **注意：** Kimi、DeepSeek V4/V4.1、GLM-5.xなど一部のモデルは、無料Neuronが残っていても**Workers PaidまたはAI Gatewayへの入金**が必要です。下表に載っていても支払い設定なしで使えるとは限りません。
-- Llama、Qwen、Mistral、Gemma、DeepSeek、GLM、Nemotron、Kimi、Graniteなど多数のモデルを提供していますが、利用可能なモデルと料金は公式サイトで確認してください。
+- **Workers Free：毎日10,000 Neurons**。UTC 00:00にリセットされ、使い切ると呼び出しが止まります。Workers Paid（月額5米ドルから）も同じ無料枠を含み、超過分は1,000 Neuronsあたり $0.011 です。
+- **有料設定が必要なモデル：** GLM-5.3、DeepSeek V4.1 Flash 1017、Inkling 2 Small。無料枠が残っていてもWorkers PaidまたはAI Gatewayの前払いクレジットが必要です。通常のテキスト生成は300 RPM、有料対象は標準課金で20 RPM、AI Gateway前払いで50 RPMが既定値です。前払い利用で無料Neuronが先に消費されるとは限りません。
+- 2026年11月20日に提供終了と告知されたモデルは、古い料金表に残っている場合も除外しています。実際の提供状況は公式モデル一覧で確認してください。
 
 <details>
 <summary>モデル料金と1日あたりのトークン数の概算</summary>
 
-- 料金単位：米ドル／100万トークン。合計は入力料金＋出力料金。
-- 1日の推定トークン数は**入力:出力＝1:1.3**を仮定し、Neuron消費率から計算しています。
-- **有料設定が必須のモデルでは、ここにあるトークン数は比較用の試算であり、実際に無料で付与される量ではありません。**
-- キャッシュ入力料金は推定から除外し、条件が同一の同系列モデルだけまとめています。
+単位は米ドル／100万トークン、合計は入力＋出力です。公式Neuron消費率と入力:出力＝1:1.3から算出し、キャッシュ割引は含めません。**有料設定が必須のモデルの数値は比較用であり、無料アカウントの利用枠ではありません。** 料金・条件が同じモデルはまとめています。
 
 | 順位 | 提供元 | モデル | 入力 | 出力 | 合計 | 1万 Neurons で使える推定トークン数/日（入力:出力＝1:1.3） | 備考 |
 |---:|---|---|---:|---:|---:|---:|---|
-| 1 | IBM | Granite 4.0 H Micro | $0.017 | $0.112 | **$0.129** | **~1.560M** | — |
-| 2 | Meta | Llama 3.2 1B Instruct | $0.027 | $0.201 | **$0.228** | **~878K** | — |
-| 3 | Mistral | Mistral 7B Instruct v0.1 | $0.110 | $0.190 | **$0.300** | **~708K** | — |
-| 4 | Meta | Llama 3.2 3B Instruct | $0.051 | $0.335 | **$0.386** | **~520K** | — |
-| 5 | Qwen | Qwen3 30B-A3B FP8 | $0.051 | $0.335 | **$0.386** | **~520K** | — |
-| 6 | Meta | Llama 3/3.1 8B Instruct AWQ | $0.123 | $0.266 | **$0.389** | **~539K** | 同一料金のため統合 |
-| 7 | Google | Gemma 4 26B-A4B IT | $0.100 | $0.300 | **$0.400** | **~516K** | — |
-| 8 | Meta | Llama 3.1 8B Instruct FP8 Fast | $0.045 | $0.384 | **$0.429** | **~465K** | — |
-| 9 | Meta | Llama 3.1 8B Instruct FP8 | $0.152 | $0.287 | **$0.439** | **~482K** | — |
-| 10 | Z.AI | GLM-4.7 Flash | $0.060 | $0.400 | **$0.460** | **~435K** | — |
-| 11 | OpenAI | GPT-OSS 20B | $0.200 | $0.300 | **$0.500** | **~429K** | — |
-| 12 | Meta | Llama Guard 3 8B | $0.484 | $0.030 | **$0.514** | **~484K** | 安全性判定用。通常のチャット向けではない |
-| 13 | Meta | Llama 3.2 11B Vision Instruct | $0.049 | $0.676 | **$0.725** | **~273K** | 画像入力に対応 |
-| 14 | Google | Gemma 3 12B IT | $0.345 | $0.556 | **$0.901** | **~237K** | — |
-| 15 | AI Singapore | Gemma SEA-LION v4 27B IT | $0.351 | $0.555 | **$0.906** | **~236K** | — |
-| 16 | Mistral | Mistral Small 3.1 24B Instruct | $0.351 | $0.555 | **$0.906** | **~236K** | — |
-| 17 | OpenAI | GPT-OSS 120B | $0.350 | $0.750 | **$1.100** | **~191K** | — |
-| 18 | Meta | Llama 3/3.1 8B Instruct | $0.282 | $0.827 | **$1.109** | **~187K** | 同一料金のため統合 |
-| 19 | Meta | Llama 4 Scout 17B-16E Instruct | $0.270 | $0.850 | **$1.120** | **~184K** | — |
-| 20 | Qwen | QwQ 32B | $0.660 | $1.000 | **$1.660** | **~129K** | — |
-| 21 | Qwen | Qwen2.5 Coder 32B Instruct | $0.660 | $1.000 | **$1.660** | **~129K** | — |
-| 22 | DeepSeek | DeepSeek V4 Flash 0731 | $0.440 | $1.320 | **$1.760** | **~117K** | キャッシュ入力 $0.014; 有料決済の設定が必要 |
-| 23 | NVIDIA | Nemotron 3 120B-A12B | $0.500 | $1.500 | **$2.000** | **~103K** | — |
-| 24 | Meta | Llama 3.1/3.3 70B Instruct FP8 Fast | $0.293 | $2.253 | **$2.546** | **~78.5K** | 同一料金のため統合 |
-| 25 | Moonshot AI | Kimi K2.5 | $0.600 | $3.000 | **$3.600** | **~56.2K** | キャッシュ入力 $0.100 |
-| 26 | Qwen | Qwen3.8 27B | $0.450 | $3.200 | **$3.650** | **~54.9K** | — |
-| 27 | Moonshot AI | Kimi K2.6 | $0.950 | $4.000 | **$4.950** | **~41.1K** | キャッシュ入力 $0.160; 有料決済の設定が必要 |
-| 28 | Moonshot AI | Kimi K2.7 Code | $0.950 | $4.000 | **$4.950** | **~41.1K** | キャッシュ入力 $0.190; 有料決済の設定が必要 |
-| 29 | DeepSeek | DeepSeek V4 Pro 0813 | $1.320 | $3.960 | **$5.280** | **~39.1K** | キャッシュ入力 $0.044; 有料決済の設定が必要 |
-| 30 | DeepSeek | DeepSeek R1 Distill Qwen 32B | $0.497 | $4.881 | **$5.378** | **~37.0K** | — |
-| 31 | Z.AI | GLM-5.2 | $1.400 | $4.400 | **$5.800** | **~35.5K** | キャッシュ入力 $0.260; 有料決済の設定が必要 |
-| 32 | Meta | Llama 2 7B Chat FP16 | $0.556 | $6.667 | **$7.223** | **~27.4K** | — |
+| 1 | IBM | `@cf/ibm-granite/granite-4.0-h-micro` | $0.017 | $0.112 | **$0.129** | **~1.560M** | — |
+| 2 | Daily | `@cf/daily-co/phonellm-mini-alpha-2` | $0.060 | $0.240 | **$0.300** | **~680K** | 電話エージェント向け |
+| 3 | Mistral | `@cf/mistral/mistral-7b-instruct-v0.1` | $0.110 | $0.190 | **$0.300** | **~708K** | — |
+| 4 | Meta | `@cf/meta/llama-3.1-8b-instruct-awq`<br>`@cf/meta/llama-3-8b-instruct-awq` | $0.123 | $0.266 | **$0.389** | **~539K** | 同一料金のため統合 |
+| 5 | Google | `@cf/google/gemma-4-26b-a4b-it` | $0.100 | $0.300 | **$0.400** | **~516K** | — |
+| 6 | Meta | `@cf/meta/llama-3.1-8b-instruct-fp8-fast` | $0.045 | $0.384 | **$0.429** | **~465K** | — |
+| 7 | Z.ai | `@cf/zai-org/glm-4.7-flash` | $0.060 | $0.400 | **$0.460** | **~435K** | — |
+| 8 | OpenAI | `@cf/openai/gpt-oss-20b` | $0.200 | $0.300 | **$0.500** | **~429K** | — |
+| 9 | Meta | `@cf/meta/llama-guard-3-8b` | $0.484 | $0.030 | **$0.514** | **~484K** | 安全性判定モデル |
+| 10 | Meta | `@cf/meta/llama-3.2-11b-vision-instruct` | $0.049 | $0.676 | **$0.725** | **~273K** | 画像入力に対応 |
+| 11 | Google | `@cf/google/gemma-3-12b-it` | $0.345 | $0.556 | **$0.901** | **~237K** | — |
+| 12 | AI Singapore | `@cf/aisingapore/gemma-sea-lion-v4-27b-it` | $0.351 | $0.555 | **$0.906** | **~236K** | — |
+| 13 | Mistral | `@cf/mistralai/mistral-small-3.1-24b-instruct` | $0.351 | $0.555 | **$0.906** | **~236K** | — |
+| 14 | OpenAI | `@cf/openai/gpt-oss-120b` | $0.350 | $0.750 | **$1.100** | **~191K** | — |
+| 15 | Meta | `@cf/meta/llama-3.1-8b-instruct`<br>`@cf/meta/llama-3-8b-instruct` | $0.282 | $0.827 | **$1.109** | **~187K** | 同一料金のため統合 |
+| 16 | Meta | `@cf/meta/llama-4-scout-17b-16e-instruct` | $0.270 | $0.850 | **$1.120** | **~184K** | — |
+| 17 | Thinking Machines | `@cf/thinkingmachines/inkling-2-small` | $0.300 | $1.000 | **$1.300** | **~158K** | キャッシュ入力 $0.100; 有料設定が必要 |
+| 18 | DeepSeek | `@cf/deepseek-ai/deepseek-v4.1-flash-1017` | $0.300 | $1.200 | **$1.500** | **~136K** | キャッシュ入力 $0.006; 有料設定が必要 |
+| 19 | Qwen | `@cf/qwen/qwen2.5-coder-32b-instruct` | $0.660 | $1.000 | **$1.660** | **~129K** | — |
+| 20 | Meta | `@cf/meta/llama-3.1-70b-instruct-fp8-fast`<br>`@cf/meta/llama-3.3-70b-instruct-fp8-fast` | $0.293 | $2.253 | **$2.546** | **~78.5K** | 同一料金のため統合 |
+| 21 | Moonshot AI | `@cf/moonshotai/kimi-k2.5` | $0.600 | $3.000 | **$3.600** | **~56.2K** | キャッシュ入力 $0.100 |
+| 22 | Qwen | `@cf/qwen/qwen3.8-27b` | $0.450 | $3.200 | **$3.650** | **~54.9K** | — |
+| 23 | Z.ai | `@cf/zai-org/glm-5.3` | $1.400 | $4.400 | **$5.800** | **~35.5K** | キャッシュ入力 $0.260; 有料設定が必要 |
+| 24 | Meta | `@cf/meta/llama-2-7b-chat-fp16` | $0.556 | $6.667 | **$7.223** | **~27.4K** | — |
 
 </details>
+
+**情報抽出専用モデル（入力のみ課金）：** Clairicは2026年12月1日以降、100万入力トークンあたり $0.240（21,818 Neurons、1万 Neurons で約458K入力トークン）。Clairic Flashは $0.100（9,091 Neurons、約1.10M入力トークン）。汎用チャットモデルではないため、1:1.3の試算は適用しません。
 
 ---
 
@@ -478,52 +470,42 @@ z-ai/glm-5.3-flash
 
 ---
 
-### Mistral
+### ~~Mistral~~
 
-> 確認日：**2026年10月30日**
+> 確認日：**2026年12月10日**
 
-**公式情報：** [使用状況と制限](https://docs.mistral.ai/admin/billing-usage/usage-limits) · [制限の説明](https://help.mistral.ai/en/articles/698531-why-am-i-hitting-api-rate-limits-and-how-do-i-increase-them)
+**通常の無料モデルAPIは提供されていません。** Free modeはVibeとStudioの試用枠のみで、一般的なモデルAPI利用は含まれません。API対応プランまたは従量課金を有効にしていない場合、モデルへのリクエストはHTTP 402（コード2314）になります。前払いの従量課金か、API利用を含むプランが必要です。旧無料APIの上限値は現行制度には適用されません。
 
-**API：** `https://api.mistral.ai`
-
-無料モードは試用・開発向けです。**RPS、TPM、月間トークン数は組織・モデルによって異なります**。管理画面の **Admin Panel → API → Limits** を確認してください。以下の数値は過去のコミュニティ報告であり、現在すべてのアカウントに保証されるものではありません。
-
-<details>
-<summary>過去の参考制限を表示</summary>
-
-| プラン | リクエスト/秒（RPS） | トークン/分（TPM） | 月間トークン |
-| --- | ---: | ---: | ---: |
-| Mistral API 無料プラン | 1/sec | 500k | 10億 |
-
-</details>
+API: `https://api.mistral.ai` · [使用状況と制限](https://docs.mistral.ai/admin/billing-usage/usage-limits) · [エラーコード](https://docs.mistral.ai/resources/error-glossary)
 
 ---
 
 ### SambaNova
 
-> 確認日：**2026年10月30日**
+> 確認日：**2026年12月10日**
 
 **公式の無料プラン制限：** https://docs.sambanova.ai/docs/en/models/rate-limits#free-tier
 
+現在の公式無料プランに掲載されているのは以下の2モデルです。
+
 | モデル | リクエスト/分 | リクエスト/日 | トークン/日 |
 | --- | ---: | ---: | ---: |
-| DeepSeek-V3.1 | 20 | 20 | 200k |
-| Meta-Llama-3.3-70B-Instruct | 20 | 20 | 200k |
 | gpt-oss-120b | 20 | 20 | 200k |
-| DeepSeek-V3.2 | 20 | 20 | 200k |
 | gemma-4-31B-it | 20 | 20 | 200k |
 
 ---
 
 ### AionLabs
 
-> 確認日：**2026年10月30日**
+> 確認日：**2026年12月10日**
 
 **公式情報：** [制限](https://www.aionlabs.ai/docs/rate-limits/) · [モデル一覧](https://www.aionlabs.ai/docs/models/)
 
 **API：** `https://api.aionlabs.ai/v1`
 
 無料枠は全モデルで共有され、**15 RPM、20,000 TPM、1日20,000トークン**が上限です。モデルごとに別々の1日枠が配られるわけではありません。
+
+**新規アカウントの有効化：** Stripeでカード認証（請求なし、カード1枚につき無料アカウント1件）を行うか、入金が必要です。有効化前は `403 permission_error` が返ります。認証必須化前のアカウントはカードなしで引き続き利用できます。
 
 | モデル | リクエスト/分 | トークン/日 |
 | --- | ---: | ---: |
@@ -542,6 +524,9 @@ z-ai/glm-5.3-flash
 **無料API：** A.X 4.0（Qwen2.5ベースの7B／72B）。主に**韓国語と英語**の処理・翻訳向けです。
 
 **公式案内：** https://github.com/SKT-AI/A.X-4.0/blob/main/apis/README.md
+
+
+公式公開テストAPIの接続先は `https://guest-api.sktax.chat/v1`、モデルIDは `ax4` です。公開ゲストキーは[公式の認証説明](https://github.com/SKT-AI/A.X-4.0/blob/main/apis/README.md#authentication)に記載されています。実際の呼び出しは今回テストしていません。
 
 ---
 
@@ -564,6 +549,9 @@ z-ai/glm-5.3-flash
 **無料枠：** アカウントあたり**初回100万トークン**。使い切っても自動補充されません。
 
 **公式案内：** https://www.scaleway.com/en/docs/generative-apis/faq/#how-does-the-free-tier-work
+
+
+新規利用者は最初の100万トークンを無料で利用でき、100万1トークン目から従量課金となります。一度限りの試用枠です。[公式サービス案内](https://www.scaleway.com/en/generative-apis/)を参照してください。
 
 ---
 
