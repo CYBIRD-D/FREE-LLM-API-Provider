@@ -2,7 +2,7 @@
 
 [English](./readme.md) | [**简体中文**](./README.zh-CN.md) | [日本語](./README.ja.md) | [Português (Brasil)](./README.pt-BR.md)
 
-> **资料最后整理：2026 年 11 月 13 日**。
+> **资料最后整理：2026 年 12 月 10 日**。
 >
 > 额度、模型列表及活动可能随时变化；请以各平台官方页面或账号控制台为准。
 
@@ -59,7 +59,7 @@
 - [Cohere](#cohere)
 - [Z.ai](#zai)
 - [GitHub Models（已停止服务）](#github-models已停止服务)
-- [Mistral](#mistral)
+- [~~Mistral~~](#mistral)
 - [SambaNova](#sambanova)
 - [AionLabs](#aionlabs)
 - [SKT](#skt)
@@ -75,7 +75,7 @@
 > 本节包含真正的免费推理服务，也包含**有次数或有效期限制的试用额度**。注意活动政策会变动；
 
 ### AMD Radeon Cloud Token Factory（中国站）
-> 最后核查：**2026 年 11 月 13 日**
+> 最后核查：**2026 年 12 月 10 日**
 
 **免费方式：** 每日重置的共享模型推理 API 额度，以 **pts** 计量；**不是一次性体验金**
 
@@ -84,25 +84,29 @@
 **API 地址（兼容 OpenAI）：** `https://developer.amd.com.cn/radeon/api/v1`；亦支持兼容 Anthropic Messages 的接口，无需自行创建 GPU 云实例。
 
 - **每天多少额度：** 每日北京时间 **00:00（UTC+8）** 重置。**不同账号的 pts/天额度可能不同，也可能调整**；
-- 官方文档中的 **10 pts/天只是示例**，不能当作统一赠送额度。(一般为1pt）
+- 官方文档中的 **10 pts/天只是示例**，不能当作统一赠送额度。（实际使用中常见为 1 pt，非统一保证）
 - **pts 代表什么：** 是模型调用的**用量计算单位**，不是现金、开发者积分、GPU 算力券，也不等于固定数量的 tokens；具体模型按每百万输入/输出 tokens 等分别计量，以模型卡显示的 pts 单价为准。
 - **限流参考：** 网关通常 **20 RPM/账号**，接入层通常 **30 RPM/API Key**，每个 API Key 通常最多 **8 个并发请求**；实际还受模型后端共享容量限制。
 <details>
   <summary>模型及额度换算（展开查看）</summary>
 
-| 模型                           |  输入价格 | 输出价格 | **1 pt 可用总 Tokens（输入:输出 = 1:1）** |
-| ---------------------------- | ----: | ---: | -------------------------------: |
-| DeepSeek-V4-Flash            |  0.14 | 0.28 |                        **4.76M** |
-| DeepSeek-V4-Flash-Vision-Exp |  0.14 | 0.28 |                        **4.76M** |
-| DeepSeek-V4.1-Flash          |  0.28 | 0.56 |                        **2.38M** |
-| Qwen3.8-Flash-Next           |  0.14 | 0.28 |                        **4.76M** |
-| Qwen3.8-27B                  | 0.035 | 0.07 |                       **19.05M** |
-| GLM-5.3-Flash                |  0.28 | 0.56 |                        **2.38M** |
-| MiMo-V2.6-Flash              |  0.14 | 0.28 |                        **4.76M** |
-| MiniCPM5-2B                  | 0.035 | 0.07 |                       **19.05M** |
-| MiniCPM-V-4.7-1B             | 0.035 | 0.07 |                       **19.05M** |
-| MiniCPM-V-4.7-35B-A3B        | 0.035 | 0.07 |                       **19.05M** |
-| Gemma-4-31B-IT               | 0.035 | 0.07 |                       **19.05M** |
+| 模型 | 输入（pts/百万 Token） | 输出（pts/百万 Token） | 1 pt 可用总 Token（输入:输出＝1:1） |
+|---|---:|---:|---:|
+| DeepSeek-V4-Flash | 0.14 | 0.28 | **4.76M** |
+| DeepSeek-V4.1-Flash | 0.28 | 0.56 | **2.38M** |
+| Qwen3.8-27B | 0.035 | 0.07 | **19.05M** |
+| Qwen4-35B-A3B | 0.035 | 0.07 | **19.05M** |
+| Qwen3.8-Flash-Next | 0.03666 | 0.07333 | **18.18M** |
+| Inkling-2-Mini | 0.035 | 0.07 | **19.05M** |
+| GLM-5.3-Flash | 0.14 | 0.28 | **4.76M** |
+| MiMo-V2.6-Flash | 0.14 | 0.28 | **4.76M** |
+| MiniCPM5-2B | 0.035 | 0.07 | **19.05M** |
+| MiniCPM-V-4.7-1B | 0.035 | 0.07 | **19.05M** |
+| MiniCPM-V-4.7-35B-A3B | 0.035 | 0.07 | **19.05M** |
+| Gemma-4-31B-IT | 0.035 | 0.07 | **19.05M** |
+| Hy4-flash | 0.14 | 0.28 | **4.76M** |
+
+单价来自[官方模型目录](https://amd-aim.github.io/radeon-cloud-docs/models/overview/)（2026 年 12 月 6 日更新）。已退役的 DeepSeek-V4-Flash-Vision-Exp 不再列入。实际在线模型以 `GET /v1/models` 为准；换算不计缓存输入优惠。
 
 
 </details>
@@ -259,13 +263,13 @@
 
 ### Google Gemini / Gemma 4
 
-> 最近核查：**2026 年 11 月 13 日**
+> 最近核查：**2026 年 12 月 10 日**
 
 **官方资料：** [各模型免费层与价格](https://ai.google.dev/gemini-api/docs/pricing) · [调用限制](https://ai.google.dev/gemini-api/docs/rate-limits) · [在 AI Studio 查看自己项目的额度](https://aistudio.google.com/rate-limit)
 
 **接口地址：** `https://generativelanguage.googleapis.com`
 
-- 根据英文版整理时的官方价格表，提供免费层的模型包括 **Gemini 3.8 Flash、Gemini 3.5 Flash-Lite 和 Gemma 4**。其他型号请查看价格页的 **Free Tier** 一栏。
+- 根据英文版整理时的官方价格表，提供免费层的模型包括 **Gemini 4 Hydrogen、Gemini 3.8 Flash、Gemini 3.5 Flash-Lite 和 Gemma 4**。其他型号请查看价格页的 **Free Tier** 一栏。
   - **Gemini 4 Argon、Gemini 3.1 Pro Preview** 等不在免费层中
 - Google **没有对所有免费账号统一保证的 RPM、TPM、RPD 数字**。额度会因项目、账号等级和模型而变化，最可靠的办法是直接查看自己的 AI Studio。
 - 限额按**项目**计算，不是每把 API Key 独立计算。每日请求次数在**太平洋时间午夜**重置。
@@ -277,7 +281,7 @@
 
 | 模型 | 每分钟请求数（RPM） | 每分钟 Token（TPM） | 每天请求数（RPD） |
 |---|---:|---:|---:|
-| Gemini 2.5～3.8 Flash | 5 | 250K | 20 |
+| Gemini 2.5～3.8 Flash / 4 Hydrogen | 5 | 250K | 20 |
 | Gemini 2.5 Flash-Lite | 10 | 250K | 20 |
 | Gemini 3.1/3.5 Flash-Lite | 15 | 250K | 500 |
 | Gemma 4 26B/31B | 30 | 16K | 14,400 |
@@ -302,6 +306,8 @@
 - 下方是英文 README 收录的**部分示例模型**，并非固定、完整的模型总数。是否仍提供免费调用，要以 [NVIDIA 实时目录](https://build.nvidia.com/models) 中的 **Free Endpoint** 标记为准。
 - 使用前请查看 NVIDIA 试用条款，避免直接输入机密数据。
 
+Free Endpoint 标签不一定代表已开放程序化调用；请检查对应模型的 API Reference 是否提供实际调用示例，部分模型仅开放 Playground。本清单为参考，并非逐个实测在线的名单。
+
 <details>
 <summary>展开 NVIDIA 模型列表</summary>
 
@@ -314,6 +320,7 @@ deepseek-ai/deepseek-v4.1-flash
 #### Google
 google/codegemma-7b  
 google/gemma-7b  
+google/gemma-4-31b-it  
 
 #### Meta
 meta/llama2-70b  
@@ -472,24 +479,17 @@ Groq 的免费层速率表中包含 **GPT-OSS 20B/120B、Qwen3.8 27B**。不同�
 
 ### ~~Cerebras~~
 
-> 最近核查：**2026 年 10 月 30 日**
+> 最近核查：**2026 年 12 月 10 日**
 
-**官方资料：** https://inference-docs.cerebras.ai/support/rate-limits
+**一次性试用，而非循环免费额度：** 添加有效付款方式后获得 $5 体验金，激活后 30 天过期。额度耗尽或过期后，API 和 Playground 暂停，除非另行购买额度；不会自动转入付费。
 
-**API 地址：** `https://api.cerebras.ai`
-
-英文仓库将 Cerebras 划除常用免费 API 推荐，主要因为**免费额度和限速过于紧张**，实用价值有限；曾记录的账号试用条件为约 **5 美元/账号**，是否仍有该活动须以官方控制台为准。
-
-| 模型 | 每分钟请求数 | 每分钟 Token | 每小时 Token | 每天 Token |
-|--------------------------------------|-----------------|---------------|-------------|------------|
-| gpt-oss-120b                         | 5               |  30k          | 1M          | 1M         |
-| gemma-4-31b                          | 5               |  30k          | 1M          | 1M         |
+API: `https://api.cerebras.ai` · [定价](https://www.cerebras.ai/pricing) · [试用限流](https://inference-docs.cerebras.ai/support/rate-limits)
 
 ---
 
 ### OpenRouter
 
-> 最近核查：**2026 年 10 月 30 日**
+> 最近核查：**2026 年 12 月 10 日**
 
 **官方资料：** [免费模型列表](https://openrouter.ai/collections/free-models) · [定价](https://openrouter.ai/pricing) · [用量限制](https://openrouter.ai/docs/api-reference/limits)
 
@@ -500,6 +500,8 @@ Groq 的免费层速率表中包含 **GPT-OSS 20B/120B、Qwen3.8 27B**。不同�
 - 已购买额度少于 **10 美元**的账号，一般每天最多调用 **50 次**免费模型；累计购买至少 **10 美元**后通常提高到每天 **1,000 次**。
 - **失败请求也可能占用免费调用次数**。价格虽然为 0、但 ID 不以 `:free` 结尾的模型，可能另有付款方式要求。
 
+官方免费模型页说明，为兼容充值手续费，名义上购买 $10 额度的高限额实际从 $9 起生效。余额为负时，免费模型也会被禁止调用，需补充余额。 [官方免费模型页](https://openrouter.ai/collections/free-models)
+
 | 模型版本（ID） | 已购买额度 | 每分钟请求上限 | 每天请求上限 |
 | --- | ---: | ---: | ---: |
 | *:free | < $10 已购额度 | 20 | 50 |
@@ -509,69 +511,49 @@ Groq 的免费层速率表中包含 **GPT-OSS 20B/120B、Qwen3.8 27B**。不同�
 
 ### Cloudflare Workers AI
 
-> 官方价格页更新：**2026 年 10 月 20 日**；以下数据整理自英文 README。
+> 最近核查：**2026 年 12 月 10 日**
 
-**官方资料：** [Workers AI 模型价格](https://developers.cloudflare.com/workers-ai/platform/pricing/#llm-model-pricing) · [Workers 套餐](https://developers.cloudflare.com/workers/platform/pricing/)
+**官方资料：** [模型价格](https://developers.cloudflare.com/workers-ai/platform/pricing/#llm-model-pricing) · [限流规则](https://developers.cloudflare.com/workers-ai/platform/limits/) · [模型目录](https://developers.cloudflare.com/workers-ai/models/) · [11 月 20 日下线公告](https://developers.cloudflare.com/changelog/post/2026-11-05-planned-model-deprecations/) · [AI Gateway 计费](https://developers.cloudflare.com/ai-gateway/features/unified-billing/)
 
-- Workers 免费套餐含 **10,000 Neurons/天**，每日 **UTC 00:00** 重置。Neuron 是 Cloudflare 衡量模型推理算力消耗的内部计费单位，**不是 Token，也不是美元**。
-- 超过免费额度的付费用量按 **每 1,000 Neurons 0.011 美元**计算。
-- **注意：** 部分 Kimi、DeepSeek V4/V4.1、GLM-5.x 模型即使还有免费 Neurons，也需要先开通 Workers Paid 或充值 AI Gateway 才能调用。**在下表出现，不代表不用绑定付款方式就能免费调用**。
-- 收录的模型涉及 Llama、Qwen、Mistral、Gemma、DeepSeek、GLM、Nemotron、Kimi、Granite 等多个系列，可选型号和免费权限请以官方页面为准。
-
-**代表性模型（具体是否免费以 Cloudflare 官网为准）：**
-
-- **Llama：** Llama 2 7B、Llama 3.1 8B/70B、Llama 3.2 1B/3B/11B Vision、Llama 4 Scout 17B-16E。
-- **Qwen：** QwQ 32B、Qwen2.5 Coder 32B、Qwen3 30B-A3B、Qwen3.8 27B。
-- **Mistral：** Mistral 7B Instruct v0.1、Mistral Small 3.1 24B。
-- **DeepSeek：** R1 Distill Qwen 32B、V4 Flash/Pro、V4.1 Flash 1017。
-- **Gemma：** Gemma 3 12B、Gemma 4 26B-A4B、Gemma SEA-LION v4 27B。
-- **其他：** Granite 4.0 H Micro、GLM-4.7 Flash、GLM-5.2/5.3/5.3 Flash、Nemotron 3 120B-A12B、Kimi K2.5/K2.6/K2.7 Code。
+- **Workers Free：每天 10,000 Neurons**，UTC 00:00 重置，用完后停止调用。Workers Paid 每月 $5 起，同样包含每日免费额度，超额部分每 1,000 Neurons 收费 $0.011。
+- **需付费资格的模型：** GLM-5.3、DeepSeek V4.1 Flash 1017、Inkling 2 Small，即使还有免费 Neurons，也必须开通 Workers Paid 或使用 AI Gateway 预付费。普通文本生成默认 300 RPM；需付费模型在普通计费下为 20 RPM，AI Gateway 预付费下为 50 RPM。不要假设预付费调用优先扣除免费 Neurons。
+- 已排除 2026 年 11 月 20 日公告下线的端点，即使旧价格仍出现在官方文档中。实际可用性以实时模型目录为准。
 
 <details>
-<summary>展开模型价格及每天大约可用多少 Token</summary>
+<summary>展开模型价格及每日 Token 换算</summary>
 
-- 价格单位：**美元/百万 Token**，合计 = 输入价 + 输出价。
-- 免费量估算假设 **输入:输出 = 1:1.3**。
-- 下表的可用 Token 数根据 Neurons/Token 费率计算，并非直接拿美元价格倒推；**已经要求付费的模型，这个数字只是数学估算，不是实得免费额度**。
-- 未将缓存输入价格计入估算。
-- 只有定价和适用备注相同时才合并同家族模型。
+单位为美元/百万 Token，合计＝输入价＋输出价。按官方 Neuron 消耗、输入:输出＝1:1.3 计算，不计缓存优惠。**需付费资格的模型所列 Token 数仅供比较，并非免费账号可用额度。** 定价及使用条件相同的型号合并显示。
 
 | 排名 | 提供商 | 模型 | 输入 | 输出 | 合计 | 每日 1 万 Neurons 约可用 Token（输入:输出＝1:1.3） | 备注 |
 |---:|---|---|---:|---:|---:|---:|---|
-| 1 | IBM | Granite 4.0 H Micro | $0.017 | $0.112 | **$0.129** | **~1.560M** | — |
-| 2 | Meta | Llama 3.2 1B Instruct | $0.027 | $0.201 | **$0.228** | **~878K** | — |
-| 3 | Mistral | Mistral 7B Instruct v0.1 | $0.110 | $0.190 | **$0.300** | **~708K** | — |
-| 4 | Meta | Llama 3.2 3B Instruct | $0.051 | $0.335 | **$0.386** | **~520K** | — |
-| 5 | Qwen | Qwen3 30B-A3B FP8 | $0.051 | $0.335 | **$0.386** | **~520K** | — |
-| 6 | Meta | Llama 3/3.1 8B Instruct AWQ | $0.123 | $0.266 | **$0.389** | **~539K** | 价格相同，合并显示 |
-| 7 | Google | Gemma 4 26B-A4B IT | $0.100 | $0.300 | **$0.400** | **~516K** | — |
-| 8 | Meta | Llama 3.1 8B Instruct FP8 Fast | $0.045 | $0.384 | **$0.429** | **~465K** | — |
-| 9 | Meta | Llama 3.1 8B Instruct FP8 | $0.152 | $0.287 | **$0.439** | **~482K** | — |
-| 10 | Z.AI | GLM-4.7 Flash | $0.060 | $0.400 | **$0.460** | **~435K** | — |
-| 11 | OpenAI | GPT-OSS 20B | $0.200 | $0.300 | **$0.500** | **~429K** | — |
-| 12 | Meta | Llama Guard 3 8B | $0.484 | $0.030 | **$0.514** | **~484K** | 安全分类器，不适合通用聊天 |
-| 13 | Meta | Llama 3.2 11B Vision Instruct | $0.049 | $0.676 | **$0.725** | **~273K** | 支持视觉输入 |
-| 14 | Google | Gemma 3 12B IT | $0.345 | $0.556 | **$0.901** | **~237K** | — |
-| 15 | AI Singapore | Gemma SEA-LION v4 27B IT | $0.351 | $0.555 | **$0.906** | **~236K** | — |
-| 16 | Mistral | Mistral Small 3.1 24B Instruct | $0.351 | $0.555 | **$0.906** | **~236K** | — |
-| 17 | OpenAI | GPT-OSS 120B | $0.350 | $0.750 | **$1.100** | **~191K** | — |
-| 18 | Meta | Llama 3/3.1 8B Instruct | $0.282 | $0.827 | **$1.109** | **~187K** | 价格相同，合并显示 |
-| 19 | Meta | Llama 4 Scout 17B-16E Instruct | $0.270 | $0.850 | **$1.120** | **~184K** | — |
-| 20 | Qwen | QwQ 32B | $0.660 | $1.000 | **$1.660** | **~129K** | — |
-| 21 | Qwen | Qwen2.5 Coder 32B Instruct | $0.660 | $1.000 | **$1.660** | **~129K** | — |
-| 22 | DeepSeek | DeepSeek V4 Flash 0731 | $0.440 | $1.320 | **$1.760** | **~117K** | 缓存输入 $0.014; 需开通付费结算 |
-| 23 | NVIDIA | Nemotron 3 120B-A12B | $0.500 | $1.500 | **$2.000** | **~103K** | — |
-| 24 | Meta | Llama 3.1/3.3 70B Instruct FP8 Fast | $0.293 | $2.253 | **$2.546** | **~78.5K** | 价格相同，合并显示 |
-| 25 | Moonshot AI | Kimi K2.5 | $0.600 | $3.000 | **$3.600** | **~56.2K** | 缓存输入 $0.100 |
-| 26 | Qwen | Qwen3.8 27B | $0.450 | $3.200 | **$3.650** | **~54.9K** | — |
-| 27 | Moonshot AI | Kimi K2.6 | $0.950 | $4.000 | **$4.950** | **~41.1K** | 缓存输入 $0.160; 需开通付费结算 |
-| 28 | Moonshot AI | Kimi K2.7 Code | $0.950 | $4.000 | **$4.950** | **~41.1K** | 缓存输入 $0.190; 需开通付费结算 |
-| 29 | DeepSeek | DeepSeek V4 Pro 0813 | $1.320 | $3.960 | **$5.280** | **~39.1K** | 缓存输入 $0.044; 需开通付费结算 |
-| 30 | DeepSeek | DeepSeek R1 Distill Qwen 32B | $0.497 | $4.881 | **$5.378** | **~37.0K** | — |
-| 31 | Z.AI | GLM-5.2 | $1.400 | $4.400 | **$5.800** | **~35.5K** | 缓存输入 $0.260; 需开通付费结算 |
-| 32 | Meta | Llama 2 7B Chat FP16 | $0.556 | $6.667 | **$7.223** | **~27.4K** | — |
+| 1 | IBM | `@cf/ibm-granite/granite-4.0-h-micro` | $0.017 | $0.112 | **$0.129** | **~1.560M** | — |
+| 2 | Daily | `@cf/daily-co/phonellm-mini-alpha-2` | $0.060 | $0.240 | **$0.300** | **~680K** | 电话智能体专项模型 |
+| 3 | Mistral | `@cf/mistral/mistral-7b-instruct-v0.1` | $0.110 | $0.190 | **$0.300** | **~708K** | — |
+| 4 | Meta | `@cf/meta/llama-3.1-8b-instruct-awq`<br>`@cf/meta/llama-3-8b-instruct-awq` | $0.123 | $0.266 | **$0.389** | **~539K** | 相同单价，合并显示 |
+| 5 | Google | `@cf/google/gemma-4-26b-a4b-it` | $0.100 | $0.300 | **$0.400** | **~516K** | — |
+| 6 | Meta | `@cf/meta/llama-3.1-8b-instruct-fp8-fast` | $0.045 | $0.384 | **$0.429** | **~465K** | — |
+| 7 | Z.ai | `@cf/zai-org/glm-4.7-flash` | $0.060 | $0.400 | **$0.460** | **~435K** | — |
+| 8 | OpenAI | `@cf/openai/gpt-oss-20b` | $0.200 | $0.300 | **$0.500** | **~429K** | — |
+| 9 | Meta | `@cf/meta/llama-guard-3-8b` | $0.484 | $0.030 | **$0.514** | **~484K** | 安全分类模型 |
+| 10 | Meta | `@cf/meta/llama-3.2-11b-vision-instruct` | $0.049 | $0.676 | **$0.725** | **~273K** | 支持视觉输入 |
+| 11 | Google | `@cf/google/gemma-3-12b-it` | $0.345 | $0.556 | **$0.901** | **~237K** | — |
+| 12 | AI Singapore | `@cf/aisingapore/gemma-sea-lion-v4-27b-it` | $0.351 | $0.555 | **$0.906** | **~236K** | — |
+| 13 | Mistral | `@cf/mistralai/mistral-small-3.1-24b-instruct` | $0.351 | $0.555 | **$0.906** | **~236K** | — |
+| 14 | OpenAI | `@cf/openai/gpt-oss-120b` | $0.350 | $0.750 | **$1.100** | **~191K** | — |
+| 15 | Meta | `@cf/meta/llama-3.1-8b-instruct`<br>`@cf/meta/llama-3-8b-instruct` | $0.282 | $0.827 | **$1.109** | **~187K** | 相同单价，合并显示 |
+| 16 | Meta | `@cf/meta/llama-4-scout-17b-16e-instruct` | $0.270 | $0.850 | **$1.120** | **~184K** | — |
+| 17 | Thinking Machines | `@cf/thinkingmachines/inkling-2-small` | $0.300 | $1.000 | **$1.300** | **~158K** | 缓存输入 $0.100; 需付费结算 |
+| 18 | DeepSeek | `@cf/deepseek-ai/deepseek-v4.1-flash-1017` | $0.300 | $1.200 | **$1.500** | **~136K** | 缓存输入 $0.006; 需付费结算 |
+| 19 | Qwen | `@cf/qwen/qwen2.5-coder-32b-instruct` | $0.660 | $1.000 | **$1.660** | **~129K** | — |
+| 20 | Meta | `@cf/meta/llama-3.1-70b-instruct-fp8-fast`<br>`@cf/meta/llama-3.3-70b-instruct-fp8-fast` | $0.293 | $2.253 | **$2.546** | **~78.5K** | 相同单价，合并显示 |
+| 21 | Moonshot AI | `@cf/moonshotai/kimi-k2.5` | $0.600 | $3.000 | **$3.600** | **~56.2K** | 缓存输入 $0.100 |
+| 22 | Qwen | `@cf/qwen/qwen3.8-27b` | $0.450 | $3.200 | **$3.650** | **~54.9K** | — |
+| 23 | Z.ai | `@cf/zai-org/glm-5.3` | $1.400 | $4.400 | **$5.800** | **~35.5K** | 缓存输入 $0.260; 需付费结算 |
+| 24 | Meta | `@cf/meta/llama-2-7b-chat-fp16` | $0.556 | $6.667 | **$7.223** | **~27.4K** | — |
 
 </details>
+
+**专项信息提取模型（仅按输入计费）：** Clairic 自 2026 年 12 月 1 日起为 $0.240/百万输入 Token（21,818 Neurons/百万，1 万 Neurons 约 458K 输入 Token）；Clairic Flash 为 $0.100（9,091 Neurons/百万，约 1.10M 输入 Token）。两者并非通用聊天模型，不适用 1:1.3 换算。
 
 ---
 
@@ -619,53 +601,42 @@ Groq 的免费层速率表中包含 **GPT-OSS 20B/120B、Qwen3.8 27B**。不同�
 
 ---
 
-### Mistral
+### ~~Mistral~~
 
-> 最近核查：**2026 年 10 月 30 日**
+> 最近核查：**2026 年 12 月 10 日**
 
-**官方资料：** [当前用量与限额](https://docs.mistral.ai/admin/billing-usage/usage-limits) · [限流说明](https://help.mistral.ai/en/articles/698531-why-am-i-hitting-api-rate-limits-and-how-do-i-increase-them)
+**不再提供常规免费模型 API。** 免费模式仅包含 Vibe、Studio 的体验额度，不包含通用模型 API 用量。没有开通相应 API 套餐或按量付费时，模型请求返回 HTTP 402（错误码 2314）。需要预充值开通按量付费，或选择包含 API 用量的套餐。旧版免费限额不再适用。
 
-**API 地址：** `https://api.mistral.ai`
-
-- 免费模式用于试用和开发，**实际 RPS、TPM 与月度 Token 限额因组织和模型而异**。请登录后台，在 **Admin Panel → API → Limits** 查看。
-- 网上常见的「1 RPS、50 万 TPM、每月 10 亿 Token」属于**历史社区报告**，不是当前所有账号都有的额度保证。
-
-<details>
-<summary>展开旧版社区额度参考（不保证仍适用）</summary>
-
-| 套餐 | 请求/秒（RPS） | Token/分钟（TPM） | Token/月 |
-| --- | ---: | ---: | ---: |
-| Mistral API 免费版 | 1/sec | 500k | 10 亿 |
-
-</details>
+API: `https://api.mistral.ai` · [用量与限额](https://docs.mistral.ai/admin/billing-usage/usage-limits) · [错误代码](https://docs.mistral.ai/resources/error-glossary)
 
 ---
 
 ### SambaNova
 
-> 最近核查：**2026 年 11 月 13 日**
+> 最近核查：**2026 年 12 月 10 日**
 
 **官方免费层限制：** https://docs.sambanova.ai/docs/en/models/rate-limits#free-tier
 
+当前官方免费层仅列出下方两个模型。
+
 | 模型 | 每分钟请求数 | 每天请求数 | 每天 Token |
 | --- | ---: | ---: | ---: |
-| DeepSeek-V3.1 | 20 | 20 | 200k |
-| Meta-Llama-3.3-70B-Instruct | 20 | 20 | 200k |
 | gpt-oss-120b | 20 | 20 | 200k |
-| DeepSeek-V3.2 | 20 | 20 | 200k |
 | gemma-4-31B-it | 20 | 20 | 200k |
 
 ---
 
 ### AionLabs
 
-> 最近核查：**2026 年 11 月 13 日**
+> 最近核查：**2026 年 12 月 10 日**
 
 **官方资料：** [调用限制](https://www.aionlabs.ai/docs/rate-limits/) · [模型目录](https://www.aionlabs.ai/docs/models/)
 
 **API 地址：** `https://api.aionlabs.ai/v1`
 
 免费层的共享限额为 **15 RPM、20,000 TPM、20,000 Token/天**。不同模型共享每日配额，而非每个模型独立赠送。
+
+**新账号激活条件：** 需通过 Stripe 验证银行卡（不扣款，一张卡只能激活一个免费账号），或充值。激活前 API 返回 `403 permission_error`；强制验证政策实施前的旧账号仍可不绑卡使用。
 
 | 模型 | 每分钟请求数 | 每天 Token |
 | --- | ---: | ---: |
@@ -684,6 +655,9 @@ Groq 的免费层速率表中包含 **GPT-OSS 20B/120B、Qwen3.8 27B**。不同�
 **免费模型：** A.X 4.0（7B、72B，基于 Qwen2.5），主要面向**韩语与英语互译**。
 
 **官方项目说明：** https://github.com/SKT-AI/A.X-4.0/blob/main/apis/README.md
+
+
+官方公开测试 API 地址为 `https://guest-api.sktax.chat/v1`，模型 ID 为 `ax4`。匿名测试密钥见[官方鉴权说明](https://github.com/SKT-AI/A.X-4.0/blob/main/apis/README.md#authentication)。本次未进行实际接口调用。
 
 ---
 
@@ -706,6 +680,9 @@ watsonx.ai 基础模型免费层的参考限额为 **2 RPS，每月 300,000 Toke
 **免费方式：** 新账号提供**一次性 100 万 Token**免费体验，用完不自动续送。
 
 **官方说明：** https://www.scaleway.com/en/docs/generative-apis/faq/#how-does-the-free-tier-work
+
+
+新用户前 100 万 Token 免费，从第 1,000,001 个 Token 起按量收费；属于一次性体验，不自动续送。参见[官方产品页](https://www.scaleway.com/en/generative-apis/)。
 
 ---
 
