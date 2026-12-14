@@ -565,7 +565,7 @@ API: `https://api.mistral.ai` · [使用状況と制限](https://docs.mistral.ai
 
 ## LLM API料金比較表
 
-> **データ更新日：2026年12月11日。** [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)から同期した参考情報であり、リアルタイム価格ではありません。利用前に各行の出典から最新料金を確認してください。
+> **データ更新日：2026年12月14日。** [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)から同期した参考情報であり、リアルタイム価格ではありません。利用前に各行の出典から最新料金を確認してください。
 
 料金単位は**米ドル／100万トークン**です。**合計＝入力100万トークンの料金＋出力100万トークンの料金**で、合計100万トークンを使った費用ではありません。キャッシュ入力が `—` の場合は**料金不明または記載なし**で、無料を意味しません。
 
@@ -651,10 +651,11 @@ API: `https://api.mistral.ai` · [使用状況と制限](https://docs.mistral.ai
 | 76 | OpenAI | GPT-5.6 Sol（通常料金） | $5.00 | $0.50 | $30.00 | **$35.00** | [出典](https://developers.openai.com/api/docs/pricing) |
 | 77 | Anthropic | Claude Fable 5.2 | $8.00 | $0.20 | $40.00 | **$48.00** | [出典](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2) |
 | 78 | OpenAI | GPT-6.2 Astra | $8.00 | $0.40 | $40.00 | **$48.00** | [出典](https://developers.openai.com/api/docs/models/gpt-6.2-astra) |
-| 79 | Anthropic | Claude Fable 5.1 | $10.00 | $0.25 | $50.00 | **$60.00** | [出典](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 80 | Anthropic | Claude Fable 5 | $10.00 | $1.00 | $50.00 | **$60.00** | [出典](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 81 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [出典](https://developers.openai.com/api/docs/pricing) |
-| 82 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [出典](https://developers.openai.com/api/docs/pricing) |
+| 79 | OpenAI | GPT-6.3 Astra | $8.00 | $0.40 | $40.00 | **$48.00** | [出典](https://developers.openai.com/api/docs/models/gpt-6.3-astra) |
+| 80 | Anthropic | Claude Fable 5.1 | $10.00 | $0.25 | $50.00 | **$60.00** | [出典](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 81 | Anthropic | Claude Fable 5 | $10.00 | $1.00 | $50.00 | **$60.00** | [出典](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 82 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [出典](https://developers.openai.com/api/docs/pricing) |
+| 83 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [出典](https://developers.openai.com/api/docs/pricing) |
 
 > **DeepSeekの時間帯別料金：** ピークはUTC **01:00～04:00、06:00～10:00**、それ以外はオフピークです。V4.1 Flash 1017のオフピーク料金は入力 **$0.15／キャッシュ入力 $0.003／出力 $0.60**、ピーク料金は **$0.30／$0.006／$1.20**（いずれも100万トークン当たり）。V4 Proの料金は上表を参照してください。
 

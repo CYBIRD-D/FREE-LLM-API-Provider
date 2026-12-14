@@ -782,9 +782,9 @@ https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing
 
 ## [LLM PRICE LIST](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)
 
-### LLM API Pricing — 2026-12-11
+### LLM API Pricing — 2026-12-14
 
-> **Updated from the [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker) (source table dated 2026-12-11).** This is a synchronized reference, not a live price feed. Provider prices and promotions can change; check the individual Pricing Source before purchasing.
+> **Updated from the [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker) (source table dated 2026-12-14).** This is a synchronized reference, not a live price feed. Provider prices and promotions can change; check the individual Pricing Source before purchasing.
 >
 > - **Unit:** USD per 1 million tokens.
 > - **Combined = Input + Output:** the price of 1M uncached input tokens **plus** 1M output tokens (not the cost per 1M total tokens).
@@ -876,9 +876,10 @@ https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing
 | 76 | OpenAI | GPT-5.6 Sol (Regular Price) | $5.00 | $0.50 | $30.00 | **$35.00** | [Source](https://developers.openai.com/api/docs/pricing) |
 | 77 | Anthropic | Claude Fable 5.2 | $8.00 | $0.20 | $40.00 | **$48.00** | [Source](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2) |
 | 78 | OpenAI | GPT-6.2 Astra | $8.00 | $0.40 | $40.00 | **$48.00** | [Source](https://developers.openai.com/api/docs/models/gpt-6.2-astra) |
-| 79 | Anthropic | Claude Fable 5.1 | $10.00 | $0.25 | $50.00 | **$60.00** | [Source](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 80 | Anthropic | Claude Fable 5 | $10.00 | $1.00 | $50.00 | **$60.00** | [Source](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 81 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [Source](https://developers.openai.com/api/docs/pricing) |
-| 82 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [Source](https://developers.openai.com/api/docs/pricing) |
+| 79 | OpenAI | GPT-6.3 Astra | $8.00 | $0.40 | $40.00 | **$48.00** | [Source](https://developers.openai.com/api/docs/models/gpt-6.3-astra) |
+| 80 | Anthropic | Claude Fable 5.1 | $10.00 | $0.25 | $50.00 | **$60.00** | [Source](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 81 | Anthropic | Claude Fable 5 | $10.00 | $1.00 | $50.00 | **$60.00** | [Source](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 82 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [Source](https://developers.openai.com/api/docs/pricing) |
+| 83 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [Source](https://developers.openai.com/api/docs/pricing) |
 
 > **DeepSeek peak/off-peak:** Peak hours are **01:00–04:00 UTC and 06:00–10:00 UTC**; all other hours are off-peak. For **DeepSeek V4.1 Flash 1017**, the source tracker gives **$0.15 input / $0.003 cached input / $0.60 output** (off-peak) and **$0.30 / $0.006 / $1.20** (peak). DeepSeek V4 Pro rates are listed in their own peak and off-peak rows above.

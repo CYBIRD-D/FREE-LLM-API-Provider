@@ -696,7 +696,7 @@ watsonx.ai 基础模型免费层的参考限额为 **2 RPS，每月 300,000 Toke
 
 ## LLM API 价格表
 
-> **数据日期：2026 年 12 月 11 日。** 本节同步自 [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)，不是实时价格接口。使用前请查看每行的「价格来源」，确认优惠是否仍然有效。
+> **数据日期：2026 年 12 月 14 日。** 本节同步自 [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)，不是实时价格接口。使用前请查看每行的「价格来源」，确认优惠是否仍然有效。
 
 **怎么看价格：** 单位为 **美元/百万 Token**。输入价指 100 万输入 Token 的价格，输出价指 100 万输出 Token 的价格；**合计 = 输入价 + 输出价**，也就是「100 万输入 + 100 万输出」的总费用，并不是每 100 万总 Token 的费用。
 
@@ -784,10 +784,11 @@ watsonx.ai 基础模型免费层的参考限额为 **2 RPS，每月 300,000 Toke
 | 76 | OpenAI | GPT-5.6 Sol（原价） | $5.00 | $0.50 | $30.00 | **$35.00** | [来源](https://developers.openai.com/api/docs/pricing) |
 | 77 | Anthropic | Claude Fable 5.2 | $8.00 | $0.20 | $40.00 | **$48.00** | [来源](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2) |
 | 78 | OpenAI | GPT-6.2 Astra | $8.00 | $0.40 | $40.00 | **$48.00** | [来源](https://developers.openai.com/api/docs/models/gpt-6.2-astra) |
-| 79 | Anthropic | Claude Fable 5.1 | $10.00 | $0.25 | $50.00 | **$60.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 80 | Anthropic | Claude Fable 5 | $10.00 | $1.00 | $50.00 | **$60.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 81 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 82 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 79 | OpenAI | GPT-6.3 Astra | $8.00 | $0.40 | $40.00 | **$48.00** | [来源](https://developers.openai.com/api/docs/models/gpt-6.3-astra) |
+| 80 | Anthropic | Claude Fable 5.1 | $10.00 | $0.25 | $50.00 | **$60.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 81 | Anthropic | Claude Fable 5 | $10.00 | $1.00 | $50.00 | **$60.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 82 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 83 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [来源](https://developers.openai.com/api/docs/pricing) |
 
 > **DeepSeek 峰谷价格：** 高峰时段为 UTC **01:00–04:00** 和 **06:00–10:00**，其他时段为低峰。DeepSeek V4.1 Flash 1017 的低峰价为输入 **$0.15** / 缓存输入 **$0.003** / 输出 **$0.60**；高峰价分别为 **$0.30 / $0.006 / $1.20**（单位均为美元/百万 Token）。V4 Pro 的峰谷价格见上表。
 
