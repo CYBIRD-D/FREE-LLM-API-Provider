@@ -784,7 +784,7 @@ https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing
 
 ### LLM API Pricing — 2026-12-14
 
-> **Updated from the [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker) (source table dated 2026-12-14).** This is a synchronized reference, not a live price feed. Provider prices and promotions can change; check the individual Pricing Source before purchasing.
+> **Updated from the [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker) (source table dated 2026-12-16).** This is a synchronized reference, not a live price feed. Provider prices and promotions can change; check the individual Pricing Source before purchasing.
 >
 > - **Unit:** USD per 1 million tokens.
 > - **Combined = Input + Output:** the price of 1M uncached input tokens **plus** 1M output tokens (not the cost per 1M total tokens).
@@ -808,13 +808,13 @@ https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing
 | 8 | OpenAI | GPT-6 Luna | $0.10 | $0.01 | $0.50 | **$0.60** | [Source](https://developers.openai.com/api/docs/pricing) |
 | 9 | Qwen | Qwen3.8 Flash | $0.15 | — | $0.47 | **$0.62** | [Source](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
 | 10 | GLM / Z.AI | GLM-5.3-Flash | $0.15 | $0.03 | $0.50 | **$0.65** | [Source](https://docs.z.ai/guides/overview/pricing) |
-| 11 | DeepSeek | DeepSeek V4.1 Flash 1017 — Off-peak | $0.15 | $0.003 | $0.60 | **$0.75** | [Source](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 11 | DeepSeek | DeepSeek V4.1 Flash 1214 — Off-peak | $0.15 | $0.003 | $0.60 | **$0.75** | [Source](https://api-docs.deepseek.com/quick_start/pricing/) |
 | 12 | MiniMax | MiniMax M3.1 Flash | $0.15 | $0.015 | $0.60 | **$0.75** | [Source](https://www.minimax.io/blog/minimax-m31f) |
 | 13 | Mistral | Mistral Small 4 | $0.15 | $0.015 | $0.60 | **$0.75** | [Source](https://docs.mistral.ai/models/mistral-small-4-0-26-03) |
 | 14 | OpenAI | GPT-5.6 Luna | $0.20 | $0.02 | $1.20 | **$1.40** | [Source](https://developers.openai.com/api/docs/pricing) |
 | 15 | Meta / OpenRouter | Muse Glimmer 30B | $0.30 | $0.04 | $1.10 | **$1.40** | [Source](https://openrouter.ai/meta/muse-glimmer-30b) |
 | 16 | OpenAI | GPT-5.4 nano | $0.20 | $0.02 | $1.25 | **$1.45** | [Source](https://developers.openai.com/api/docs/pricing) |
-| 17 | DeepSeek | DeepSeek V4.1 Flash 1017 — Peak | $0.30 | $0.006 | $1.20 | **$1.50** | [Source](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 17 | DeepSeek | DeepSeek V4.1 Flash 1214 — Peak | $0.30 | $0.006 | $1.20 | **$1.50** | [Source](https://api-docs.deepseek.com/quick_start/pricing/) |
 | 18 | MiniMax | MiniMax M2.7 | $0.30 | $0.06 | $1.20 | **$1.50** | [Source](https://platform.minimax.io/docs/guides/pricing-paygo) |
 | 19 | MiniMax | MiniMax M3 | $0.30 | $0.06 | $1.20 | **$1.50** | [Source](https://platform.minimax.io/docs/guides/pricing-paygo) |
 | 20 | Qwen | Qwen3.7 Plus (Promo) | $0.32 | — | $1.28 | **$1.60** | [Source](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
@@ -882,4 +882,4 @@ https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing
 | 82 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [Source](https://developers.openai.com/api/docs/pricing) |
 | 83 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [Source](https://developers.openai.com/api/docs/pricing) |
 
-> **DeepSeek peak/off-peak:** Peak hours are **01:00–04:00 UTC and 06:00–10:00 UTC**; all other hours are off-peak. For **DeepSeek V4.1 Flash 1017**, the source tracker gives **$0.15 input / $0.003 cached input / $0.60 output** (off-peak) and **$0.30 / $0.006 / $1.20** (peak). DeepSeek V4 Pro rates are listed in their own peak and off-peak rows above.
+> **DeepSeek peak/off-peak:** Peak hours are **01:00–04:00 UTC and 06:00–10:00 UTC**, Monday–Friday excluding Chinese public holidays; all other hours are off-peak. For **DeepSeek V4.1 Flash 1214**, the source tracker gives **$0.15 input / $0.003 cached input / $0.60 output** (off-peak) and **$0.30 / $0.006 / $1.20** (peak). DeepSeek V4 Pro rates are listed in their own peak and off-peak rows above.
