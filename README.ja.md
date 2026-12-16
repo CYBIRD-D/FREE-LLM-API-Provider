@@ -565,7 +565,7 @@ API: `https://api.mistral.ai` · [使用状況と制限](https://docs.mistral.ai
 
 ## LLM API料金比較表
 
-> **データ更新日：2026年12月14日。** [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)から同期した参考情報であり、リアルタイム価格ではありません。利用前に各行の出典から最新料金を確認してください。
+> **データ更新日：2026年12月16日。** [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)から同期した参考情報であり、リアルタイム価格ではありません。利用前に各行の出典から最新料金を確認してください。
 
 料金単位は**米ドル／100万トークン**です。**合計＝入力100万トークンの料金＋出力100万トークンの料金**で、合計100万トークンを使った費用ではありません。キャッシュ入力が `—` の場合は**料金不明または記載なし**で、無料を意味しません。
 
@@ -583,13 +583,13 @@ API: `https://api.mistral.ai` · [使用状況と制限](https://docs.mistral.ai
 | 8 | OpenAI | GPT-6 Luna | $0.10 | $0.01 | $0.50 | **$0.60** | [出典](https://developers.openai.com/api/docs/pricing) |
 | 9 | Qwen | Qwen3.8 Flash | $0.15 | — | $0.47 | **$0.62** | [出典](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
 | 10 | GLM / Z.AI | GLM-5.3-Flash | $0.15 | $0.03 | $0.50 | **$0.65** | [出典](https://docs.z.ai/guides/overview/pricing) |
-| 11 | DeepSeek | DeepSeek V4.1 Flash 1017 — Off-peak | $0.15 | $0.003 | $0.60 | **$0.75** | [出典](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 11 | DeepSeek | DeepSeek V4.1 Flash 1214 — Off-peak | $0.15 | $0.003 | $0.60 | **$0.75** | [出典](https://api-docs.deepseek.com/quick_start/pricing/) |
 | 12 | MiniMax | MiniMax M3.1 Flash | $0.15 | $0.015 | $0.60 | **$0.75** | [出典](https://www.minimax.io/blog/minimax-m31f) |
 | 13 | Mistral | Mistral Small 4 | $0.15 | $0.015 | $0.60 | **$0.75** | [出典](https://docs.mistral.ai/models/mistral-small-4-0-26-03) |
 | 14 | OpenAI | GPT-5.6 Luna | $0.20 | $0.02 | $1.20 | **$1.40** | [出典](https://developers.openai.com/api/docs/pricing) |
 | 15 | Meta / OpenRouter | Muse Glimmer 30B | $0.30 | $0.04 | $1.10 | **$1.40** | [出典](https://openrouter.ai/meta/muse-glimmer-30b) |
 | 16 | OpenAI | GPT-5.4 nano | $0.20 | $0.02 | $1.25 | **$1.45** | [出典](https://developers.openai.com/api/docs/pricing) |
-| 17 | DeepSeek | DeepSeek V4.1 Flash 1017 — Peak | $0.30 | $0.006 | $1.20 | **$1.50** | [出典](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 17 | DeepSeek | DeepSeek V4.1 Flash 1214 — Peak | $0.30 | $0.006 | $1.20 | **$1.50** | [出典](https://api-docs.deepseek.com/quick_start/pricing/) |
 | 18 | MiniMax | MiniMax M2.7 | $0.30 | $0.06 | $1.20 | **$1.50** | [出典](https://platform.minimax.io/docs/guides/pricing-paygo) |
 | 19 | MiniMax | MiniMax M3 | $0.30 | $0.06 | $1.20 | **$1.50** | [出典](https://platform.minimax.io/docs/guides/pricing-paygo) |
 | 20 | Qwen | Qwen3.7 Plus（割引料金） | $0.32 | — | $1.28 | **$1.60** | [出典](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
@@ -657,7 +657,7 @@ API: `https://api.mistral.ai` · [使用状況と制限](https://docs.mistral.ai
 | 82 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [出典](https://developers.openai.com/api/docs/pricing) |
 | 83 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [出典](https://developers.openai.com/api/docs/pricing) |
 
-> **DeepSeekの時間帯別料金：** ピークはUTC **01:00～04:00、06:00～10:00**、それ以外はオフピークです。V4.1 Flash 1017のオフピーク料金は入力 **$0.15／キャッシュ入力 $0.003／出力 $0.60**、ピーク料金は **$0.30／$0.006／$1.20**（いずれも100万トークン当たり）。V4 Proの料金は上表を参照してください。
+> **DeepSeekの時間帯別料金：** ピークは月～金曜日（中国の法定祝日を除く）のUTC **01:00～04:00、06:00～10:00**、それ以外はオフピークです。V4.1 Flash 1214のオフピーク料金は入力 **$0.15／キャッシュ入力 $0.003／出力 $0.60**、ピーク料金は **$0.30／$0.006／$1.20**（いずれも100万トークン当たり）。V4 Proの料金は上表を参照してください。
 
 ---
 
