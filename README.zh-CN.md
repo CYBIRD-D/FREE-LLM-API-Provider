@@ -696,7 +696,7 @@ watsonx.ai 基础模型免费层的参考限额为 **2 RPS，每月 300,000 Toke
 
 ## LLM API 价格表
 
-> **数据日期：2026 年 12 月 14 日。** 本节同步自 [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)，不是实时价格接口。使用前请查看每行的「价格来源」，确认优惠是否仍然有效。
+> **数据日期：2026 年 12 月 16 日。** 本节同步自 [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)，不是实时价格接口。使用前请查看每行的「价格来源」，确认优惠是否仍然有效。
 
 **怎么看价格：** 单位为 **美元/百万 Token**。输入价指 100 万输入 Token 的价格，输出价指 100 万输出 Token 的价格；**合计 = 输入价 + 输出价**，也就是「100 万输入 + 100 万输出」的总费用，并不是每 100 万总 Token 的费用。
 
@@ -716,13 +716,13 @@ watsonx.ai 基础模型免费层的参考限额为 **2 RPS，每月 300,000 Toke
 | 8 | OpenAI | GPT-6 Luna | $0.10 | $0.01 | $0.50 | **$0.60** | [来源](https://developers.openai.com/api/docs/pricing) |
 | 9 | Qwen | Qwen3.8 Flash | $0.15 | — | $0.47 | **$0.62** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
 | 10 | GLM / Z.AI | GLM-5.3-Flash | $0.15 | $0.03 | $0.50 | **$0.65** | [来源](https://docs.z.ai/guides/overview/pricing) |
-| 11 | DeepSeek | DeepSeek V4.1 Flash 1017 — Off-peak | $0.15 | $0.003 | $0.60 | **$0.75** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 11 | DeepSeek | DeepSeek V4.1 Flash 1214 — Off-peak | $0.15 | $0.003 | $0.60 | **$0.75** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
 | 12 | MiniMax | MiniMax M3.1 Flash | $0.15 | $0.015 | $0.60 | **$0.75** | [来源](https://www.minimax.io/blog/minimax-m31f) |
 | 13 | Mistral | Mistral Small 4 | $0.15 | $0.015 | $0.60 | **$0.75** | [来源](https://docs.mistral.ai/models/mistral-small-4-0-26-03) |
 | 14 | OpenAI | GPT-5.6 Luna | $0.20 | $0.02 | $1.20 | **$1.40** | [来源](https://developers.openai.com/api/docs/pricing) |
 | 15 | Meta / OpenRouter | Muse Glimmer 30B | $0.30 | $0.04 | $1.10 | **$1.40** | [来源](https://openrouter.ai/meta/muse-glimmer-30b) |
 | 16 | OpenAI | GPT-5.4 nano | $0.20 | $0.02 | $1.25 | **$1.45** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 17 | DeepSeek | DeepSeek V4.1 Flash 1017 — Peak | $0.30 | $0.006 | $1.20 | **$1.50** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 17 | DeepSeek | DeepSeek V4.1 Flash 1214 — Peak | $0.30 | $0.006 | $1.20 | **$1.50** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
 | 18 | MiniMax | MiniMax M2.7 | $0.30 | $0.06 | $1.20 | **$1.50** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
 | 19 | MiniMax | MiniMax M3 | $0.30 | $0.06 | $1.20 | **$1.50** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
 | 20 | Qwen | Qwen3.7 Plus（优惠价） | $0.32 | — | $1.28 | **$1.60** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
@@ -790,7 +790,7 @@ watsonx.ai 基础模型免费层的参考限额为 **2 RPS，每月 300,000 Toke
 | 82 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [来源](https://developers.openai.com/api/docs/pricing) |
 | 83 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [来源](https://developers.openai.com/api/docs/pricing) |
 
-> **DeepSeek 峰谷价格：** 高峰时段为 UTC **01:00–04:00** 和 **06:00–10:00**，其他时段为低峰。DeepSeek V4.1 Flash 1017 的低峰价为输入 **$0.15** / 缓存输入 **$0.003** / 输出 **$0.60**；高峰价分别为 **$0.30 / $0.006 / $1.20**（单位均为美元/百万 Token）。V4 Pro 的峰谷价格见上表。
+> **DeepSeek 峰谷价格：** 高峰时段为中国工作日（周一至周五，中国法定节假日除外）UTC **01:00–04:00** 和 **06:00–10:00**，其他时段为低峰。DeepSeek V4.1 Flash 1214 的低峰价为输入 **$0.15** / 缓存输入 **$0.003** / 输出 **$0.60**；高峰价分别为 **$0.30 / $0.006 / $1.20**（单位均为美元/百万 Token）。V4 Pro 的峰谷价格见上表。
 
 ---
 
