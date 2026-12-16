@@ -565,7 +565,7 @@ Novos clientes recebem o primeiro milhão de tokens gratuitamente; a cobrança c
 
 ## Comparação de preços de API
 
-> **Tabela atualizada em 14 de dezembro de 2026.** Dados sincronizados com o [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker). Não é uma cotação em tempo real: consulte a fonte de cada linha antes de tomar decisões.
+> **Tabela atualizada em 16 de dezembro de 2026.** Dados sincronizados com o [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker). Não é uma cotação em tempo real: consulte a fonte de cada linha antes de tomar decisões.
 
 **Unidade:** dólares americanos por **1 milhão de tokens**. O campo **Combinado = preço de 1M tokens de entrada + preço de 1M tokens de saída** — e **não** o custo de apenas 1 milhão de tokens no total. Um traço (`—`) na entrada em cache significa **valor não informado ou indisponível**, não preço zero.
 
@@ -583,13 +583,13 @@ A classificação é pelo menor valor combinado; em caso de empate, favorece a m
 | 8 | OpenAI | GPT-6 Luna | $0.10 | $0.01 | $0.50 | **$0.60** | [Fonte](https://developers.openai.com/api/docs/pricing) |
 | 9 | Qwen | Qwen3.8 Flash | $0.15 | — | $0.47 | **$0.62** | [Fonte](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
 | 10 | GLM / Z.AI | GLM-5.3-Flash | $0.15 | $0.03 | $0.50 | **$0.65** | [Fonte](https://docs.z.ai/guides/overview/pricing) |
-| 11 | DeepSeek | DeepSeek V4.1 Flash 1017 — Off-peak | $0.15 | $0.003 | $0.60 | **$0.75** | [Fonte](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 11 | DeepSeek | DeepSeek V4.1 Flash 1214 — Off-peak | $0.15 | $0.003 | $0.60 | **$0.75** | [Fonte](https://api-docs.deepseek.com/quick_start/pricing/) |
 | 12 | MiniMax | MiniMax M3.1 Flash | $0.15 | $0.015 | $0.60 | **$0.75** | [Fonte](https://www.minimax.io/blog/minimax-m31f) |
 | 13 | Mistral | Mistral Small 4 | $0.15 | $0.015 | $0.60 | **$0.75** | [Fonte](https://docs.mistral.ai/models/mistral-small-4-0-26-03) |
 | 14 | OpenAI | GPT-5.6 Luna | $0.20 | $0.02 | $1.20 | **$1.40** | [Fonte](https://developers.openai.com/api/docs/pricing) |
 | 15 | Meta / OpenRouter | Muse Glimmer 30B | $0.30 | $0.04 | $1.10 | **$1.40** | [Fonte](https://openrouter.ai/meta/muse-glimmer-30b) |
 | 16 | OpenAI | GPT-5.4 nano | $0.20 | $0.02 | $1.25 | **$1.45** | [Fonte](https://developers.openai.com/api/docs/pricing) |
-| 17 | DeepSeek | DeepSeek V4.1 Flash 1017 — Peak | $0.30 | $0.006 | $1.20 | **$1.50** | [Fonte](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 17 | DeepSeek | DeepSeek V4.1 Flash 1214 — Peak | $0.30 | $0.006 | $1.20 | **$1.50** | [Fonte](https://api-docs.deepseek.com/quick_start/pricing/) |
 | 18 | MiniMax | MiniMax M2.7 | $0.30 | $0.06 | $1.20 | **$1.50** | [Fonte](https://platform.minimax.io/docs/guides/pricing-paygo) |
 | 19 | MiniMax | MiniMax M3 | $0.30 | $0.06 | $1.20 | **$1.50** | [Fonte](https://platform.minimax.io/docs/guides/pricing-paygo) |
 | 20 | Qwen | Qwen3.7 Plus (promoção) | $0.32 | — | $1.28 | **$1.60** | [Fonte](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
@@ -657,7 +657,7 @@ A classificação é pelo menor valor combinado; em caso de empate, favorece a m
 | 82 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [Fonte](https://developers.openai.com/api/docs/pricing) |
 | 83 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [Fonte](https://developers.openai.com/api/docs/pricing) |
 
-> **Preços DeepSeek por horário:** pico entre **01h–04h UTC** e **06h–10h UTC**; nos demais horários, vale o preço fora de pico. Para DeepSeek V4.1 Flash 1017, o preço fora do pico é **$0.15 entrada / $0.003 cache / $0.60 saída**, e no pico é **$0.30 / $0.006 / $1.20** por 1M tokens. Os preços do V4 Pro constam na tabela.
+> **Preços DeepSeek por horário:** pico entre **01h–04h UTC** e **06h–10h UTC**, de segunda a sexta, exceto feriados nacionais chineses; nos demais horários, vale o preço fora de pico. Para DeepSeek V4.1 Flash 1214, o preço fora do pico é **$0.15 entrada / $0.003 cache / $0.60 saída**, e no pico é **$0.30 / $0.006 / $1.20** por 1M tokens. Os preços do V4 Pro constam na tabela.
 
 ---
 
