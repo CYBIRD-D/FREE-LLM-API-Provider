@@ -1,5 +1,7 @@
 # 無料で使える LLM API・クラウドモデル一覧
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 [English](./readme.md) | [简体中文](./README.zh-CN.md) | [**日本語**](./README.ja.md) | [Português (Brasil)](./README.pt-BR.md)
 
 > **情報の基準日：2026年12月10日。** 英語版 README の内容を日本語で整理したものです。モデルの提供状況・無料枠・キャンペーンは変更されるため、利用時には各サービスの公式サイトとアカウント画面を確認してください。
@@ -665,3 +667,5 @@ API: `https://api.mistral.ai` · [使用状況と制限](https://docs.mistral.ai
 ---
 
 [ページ先頭へ](#無料で使える-llm-apiクラウドモデル一覧) · [English](./readme.md) · [简体中文](./README.zh-CN.md) · [Português](./README.pt-BR.md)
+
+CYBIRD-D のオリジナルコンテンツには [MITNC-1.0](./LICENSE) が適用されます。第三者のコンテンツには元の利用条件が適用されます。

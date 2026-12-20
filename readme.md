@@ -1,5 +1,7 @@
 # Free LLM API Provider
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 [**English**](./readme.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [Português (Brasil)](./README.pt-BR.md)
 > Last reviewed: **2026-12-10** 
 
@@ -886,3 +888,5 @@ https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing
 | 85 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [Source](https://developers.openai.com/api/docs/pricing) |
 
 > **DeepSeek peak/off-peak:** Peak hours are **01:00–04:00 UTC and 06:00–10:00 UTC**, Monday–Friday excluding Chinese public holidays; all other hours are off-peak. For **DeepSeek V4.1 Flash 1214**, the source tracker gives **$0.15 input / $0.003 cached input / $0.60 output** (off-peak) and **$0.30 / $0.006 / $1.20** (peak). DeepSeek V4 Pro rates are listed in their own peak and off-peak rows above.
+
+Original work by CYBIRD-D is licensed under [MITNC-1.0](./LICENSE). Third-party materials retain their original terms.

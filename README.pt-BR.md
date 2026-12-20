@@ -1,5 +1,7 @@
 # Provedores de API de LLM grátis
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 [English](./readme.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [**Português (Brasil)**](./README.pt-BR.md)
 
 > **Referência dos dados: 10 de dezembro de 2026.** Esta versão traduz e organiza as informações do README em inglês. Modelos, cotas e campanhas podem mudar; consulte sempre a documentação oficial e os limites exibidos na sua conta.
@@ -665,3 +667,5 @@ A classificação é pelo menor valor combinado; em caso de empate, favorece a m
 ---
 
 [Voltar ao início](#provedores-de-api-de-llm-grátis) · [English](./readme.md) · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
+
+O conteúdo original de CYBIRD-D está sob a licença [MITNC-1.0](./LICENSE). Materiais de terceiros mantêm seus termos originais.

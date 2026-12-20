@@ -1,5 +1,7 @@
 # 免费 LLM API 平台汇总
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 [English](./readme.md) | [**简体中文**](./README.zh-CN.md) | [日本語](./README.ja.md) | [Português (Brasil)](./README.pt-BR.md)
 
 > **资料最后整理：2026 年 12 月 10 日**。
@@ -798,3 +800,5 @@ watsonx.ai 基础模型免费层的参考限额为 **2 RPS，每月 300,000 Toke
 ---
 
 [返回顶部](#免费-llm-api-平台汇总) · [English README](./readme.md)
+
+CYBIRD-D 的原创内容采用 [MITNC-1.0](./LICENSE) 许可。第三方内容保留其原有许可条款。
