@@ -58,6 +58,7 @@ You may also want to read my other posts:
   - [~~Ollama~~](#ollama)
   - [★Groq](#groq)
   - [~~Cerebras~~](#cerebras)
+  - [~~MartLLM~~](#martllm)
   - [OpenRouter](#openrouter)
   - [Cloudflare](#cloudflare)
   - [Cohere](#cohere)
@@ -382,6 +383,18 @@ Endpoint (OpenAI-compatible): https://api.groq.com/openai/v1
 **One-time trial, not a recurring free tier:** add a valid payment method to get $5 in promotional credits, expiring 30 days after activation. API and Playground access pause when credits expire or run out unless you purchase credits separately; no automatic paid enrollment.
 
 API: `https://api.cerebras.ai` · [Pricing](https://www.cerebras.ai/pricing) · [Trial limits](https://inference-docs.cerebras.ai/support/rate-limits)
+
+---
+
+### ~~MartLLM~~
+
+> Last checked: **2026-12-25**
+
+**Paid marketplace, no free tier and no trial credit:** new accounts start at **$0 prepaid**. Top-up minimum is **$5** by card or PayPal, and inference does not run before a top-up. Media models (image, video, music, speech) are the point of it, and those are priced per request rather than per token, so the token price list does not describe what most of the catalogue costs.
+
+What it does have instead of a free tier: a keyless public endpoint (no account, no card) lists models and returns the exact price of one media request before it is made, so a price can be checked without signing up. Chat models are the exception: `quote` refuses them and points at the per-token price instead, since they are billed per token. Credit does not expire and failed requests are not billed.
+
+API: `https://api.martllm.com/v1` · [Quickstart](https://martllm.com/docs/quickstart) · [Per-token prices](https://martllm.com/llm-api-pricing)
 
 ---
 
