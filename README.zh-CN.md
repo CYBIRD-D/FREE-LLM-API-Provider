@@ -699,7 +699,7 @@ watsonx.ai 基础模型免费层的参考限额为 **2 RPS，每月 300,000 Toke
 
 ## LLM API 价格表
 
-> **数据日期：2026 年 12 月 19 日。** 本节同步自 [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)，不是实时价格接口。使用前请查看每行的「价格来源」，确认优惠是否仍然有效。
+> **数据日期：2026 年 12 月 26 日。** 本节同步自 [LLM API Official Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Price-Tracker)，不是实时价格接口。使用前请查看每行的「价格来源」，确认优惠是否仍然有效。
 
 **怎么看价格：** 单位为 **美元/百万 Token**。输入价指 100 万输入 Token 的价格，输出价指 100 万输出 Token 的价格；**合计 = 输入价 + 输出价**，也就是「100 万输入 + 100 万输出」的总费用，并不是每 100 万总 Token 的费用。
 
@@ -707,93 +707,101 @@ watsonx.ai 基础模型免费层的参考限额为 **2 RPS，每月 300,000 Toke
 
 对分段计价的模型，排名使用最低或默认上下文区间；其他区间的价格见完整价格仓库。Qwen 采用阿里云百炼国际站（新加坡）价格。此处仅保留**八列价格信息**；需要开源情况、参数规模等信息可查看[完整价格仓库](https://github.com/CYBIRD-D/LLM-API-Price-Tracker#price-leaderboard)。
 
+> Kimi K3.2 Flash 已公布价格，自助 API 尚未上线。Hy4.1 Flash 按折扣前的标价排名。
+
 | 排名 | 提供商 | 模型 | 输入 | 缓存输入 | 输出 | 合计 | 价格来源 |
 |---:|---|---|---:|---:|---:|---:|---|
 | 1 | Qwen | Qwen3.7 Flash | $0.03 | — | $0.13 | **$0.16** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
 | 2 | Meta / OpenRouter | Muse Spark 1.2/1.3 Contributor | $0.10 | $0.002 | $0.20 | **$0.30** | [来源](https://openrouter.ai/meta/muse-spark-1.3-contributor) |
 | 3 | Tencent / OpenRouter | Hy4 Flash | $0.07 | $0.003 | $0.281 | **$0.351** | [来源](https://cloud.tencent.com/tokenhub/hy4-flash-en) |
-| 4 | Meta | Muse Ember 1.1 | $0.07 | $0.002 | $0.35 | **$0.42** | [来源](https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1) |
-| 5 | Qwen | Qwen3.5 Flash | $0.10 | — | $0.40 | **$0.50** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
-| 6 | Meta | Muse Ember 1.0 | $0.10 | $0.004 | $0.50 | **$0.60** | [来源](https://dev.meta.ai/docs/pricing-rate-limits) |
-| 7 | Anthropic | Claude Haiku 5.5 | $0.10 | $0.01 | $0.50 | **$0.60** | [来源](https://platform.claude.com/docs/en/models/haiku-5-5/overview) |
-| 8 | OpenAI | GPT-6 Luna | $0.10 | $0.01 | $0.50 | **$0.60** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 9 | Qwen | Qwen3.8 Flash | $0.15 | — | $0.47 | **$0.62** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
-| 10 | GLM / Z.AI | GLM-5.3-Flash | $0.15 | $0.03 | $0.50 | **$0.65** | [来源](https://docs.z.ai/guides/overview/pricing) |
-| 11 | DeepSeek | DeepSeek V4.1 Flash 1214 — Off-peak | $0.15 | $0.003 | $0.60 | **$0.75** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
-| 12 | MiniMax | MiniMax M3.1 Flash | $0.15 | $0.015 | $0.60 | **$0.75** | [来源](https://www.minimax.io/blog/minimax-m31f) |
-| 13 | Mistral | Mistral Small 4 | $0.15 | $0.015 | $0.60 | **$0.75** | [来源](https://docs.mistral.ai/models/mistral-small-4-0-26-03) |
-| 14 | OpenAI | GPT-5.6 Luna | $0.20 | $0.02 | $1.20 | **$1.40** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 15 | Meta / OpenRouter | Muse Glimmer 30B | $0.30 | $0.04 | $1.10 | **$1.40** | [来源](https://openrouter.ai/meta/muse-glimmer-30b) |
-| 16 | OpenAI | GPT-5.4 nano | $0.20 | $0.02 | $1.25 | **$1.45** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 17 | DeepSeek | DeepSeek V4.1 Flash 1214 — Peak | $0.30 | $0.006 | $1.20 | **$1.50** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
-| 18 | Meta / OpenRouter | Muse Glimmer 1.5 | $0.30 | $0.04 | $1.20 | **$1.50** | [来源](https://openrouter.ai/meta/muse-glimmer-1.5) |
-| 19 | MiniMax | MiniMax M2.7 | $0.30 | $0.06 | $1.20 | **$1.50** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
-| 20 | MiniMax | MiniMax M3 | $0.30 | $0.06 | $1.20 | **$1.50** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
-| 21 | Qwen | Qwen3.7 Plus（优惠价） | $0.32 | — | $1.28 | **$1.60** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
-| 22 | Google | Gemini 3.1 Flash-Lite | $0.25 | $0.025 | $1.50 | **$1.75** | [来源](https://ai.google.dev/gemini-api/docs/pricing) |
-| 23 | Qwen | Qwen3.6 Flash | $0.25 | — | $1.50 | **$1.75** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
-| 24 | Qwen | Qwen3.7 Plus（原价） | $0.40 | — | $1.60 | **$2.00** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
-| 25 | MiniMax | MiniMax M3 — Priority | $0.45 | $0.09 | $1.80 | **$2.25** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
-| 26 | DeepSeek | DeepSeek V4 Pro — Off-peak | $0.66 | $0.022 | $1.98 | **$2.64** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
-| 27 | Google | Gemini 3.5 Flash-Lite | $0.30 | $0.03 | $2.50 | **$2.80** | [来源](https://ai.google.dev/gemini-api/docs/pricing) |
-| 28 | Mistral | Mistral Large 4 | $0.70 | $0.07 | $2.10 | **$2.80** | [来源](https://docs.mistral.ai/models/mistral-large-4-0) |
-| 29 | Qwen | Qwen3.5 Plus | $0.40 | — | $2.40 | **$2.80** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
-| 30 | MiniMax | MiniMax M2.7 Highspeed | $0.60 | $0.06 | $2.40 | **$3.00** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
-| 31 | xAI | Grok Build 0.1 | $1.00 | $0.20 | $2.00 | **$3.00** | [来源](https://docs.x.ai/developers/pricing) |
-| 32 | Tencent / OpenRouter | Hy4 | $0.834 | $0.042 | $2.501 | **$3.335** | [来源](https://openrouter.ai/tencent/hy4) |
-| 33 | Qwen | Qwen3.6 Plus | $0.50 | — | $3.00 | **$3.50** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
-| 34 | xAI | Grok 4.20/4.3 | $1.25 | $0.20 | $2.50 | **$3.75** | [来源](https://docs.x.ai/developers/pricing) |
-| 35 | MiniMax | MiniMax M4 | $0.80 | $0.05 | $3.10 | **$3.90** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
-| 36 | GLM / Z.AI | GLM-5 | $1.00 | $0.20 | $3.20 | **$4.20** | [来源](https://docs.z.ai/guides/overview/pricing) |
-| 37 | Google | Gemini 3.6/3.8 Flash（优惠价） | $0.75 | $0.075 | $3.75 | **$4.50** | [来源](https://ai.google.dev/gemini-api/docs/pricing) |
-| 38 | Kimi | Kimi K2.6 | $0.95 | $0.16 | $4.00 | **$4.95** | [来源](https://www.kimi.com/) |
-| 39 | Kimi | Kimi K2.7 Code | $0.95 | $0.19 | $4.00 | **$4.95** | [来源](https://www.kimi.com/) |
-| 40 | GLM / Z.AI | GLM-5-Turbo | $1.20 | $0.24 | $4.00 | **$5.20** | [来源](https://docs.z.ai/guides/overview/pricing) |
-| 41 | OpenAI | GPT-5.4 mini | $0.75 | $0.075 | $4.50 | **$5.25** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 42 | DeepSeek | DeepSeek V4 Pro — Peak | $1.32 | $0.044 | $3.96 | **$5.28** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
-| 43 | Meta / OpenRouter | Muse Spark 1.1/1.2/1.3 | $1.25 | $0.15 | $4.25 | **$5.50** | [来源](https://openrouter.ai/meta/muse-spark-1.3) |
-| 44 | Meta / OpenRouter | Muse Spark Open | $1.25 | $0.15 | $4.25 | **$5.50** | [来源](https://openrouter.ai/meta/muse-spark-open) |
-| 45 | GLM / Z.AI | GLM-5.1 | $1.40 | $0.26 | $4.40 | **$5.80** | [来源](https://docs.z.ai/guides/overview/pricing) |
-| 46 | GLM / Z.AI | GLM-5.2/5.3 | $1.40 | $0.26 | $4.40 | **$5.80** | [来源](https://docs.z.ai/guides/overview/pricing) |
-| 47 | GLM / Z.AI | GLM-5.4 | $1.40 | $0.26 | $4.40 | **$5.80** | [来源](https://docs.z.ai/guides/overview/pricing) |
-| 48 | OpenAI | GPT-6.1 Terra | $1.00 | $0.05 | $5.00 | **$6.00** | [来源](https://developers.openai.com/api/docs/models/gpt-6.1-terra) |
-| 49 | xAI | Grok 4.5 | $2.00 | $0.30 | $6.00 | **$8.00** | [来源](https://docs.x.ai/developers/pricing) |
-| 50 | xAI | Grok 4.6 | $2.00 | $0.50 | $6.00 | **$8.00** | [来源](https://docs.x.ai/developers/pricing) |
-| 51 | xAI | Grok 4.7 | $2.00 | $0.50 | $6.00 | **$8.00** | [来源](https://docs.x.ai/developers/pricing) |
-| 52 | Qwen | Qwen3.8 Max | $2.00 | — | $6.00 | **$8.00** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
-| 53 | Google | Gemini Helium | $1.50 | $0.075 | $7.50 | **$9.00** | [来源](https://ai.google.dev/gemini-api/docs/pricing#gemini-helium) |
-| 54 | Google | Gemini 3.6/3.8 Flash（原价） | $1.50 | $0.15 | $7.50 | **$9.00** | [来源](https://ai.google.dev/gemini-api/docs/pricing) |
-| 55 | Mistral | Mistral Medium 3.5 | $1.50 | $0.15 | $7.50 | **$9.00** | [来源](https://docs.mistral.ai/models/) |
-| 56 | Kimi | Kimi K2.7 Code Highspeed | $1.90 | $0.38 | $8.00 | **$9.90** | [来源](https://www.kimi.com/) |
-| 57 | Qwen | Qwen3.7 Max | $2.50 | — | $7.50 | **$10.00** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
-| 58 | Anthropic | Claude Sonnet 5.5 | $2.00 | $0.10 | $10.00 | **$12.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 59 | Google | Gemini 4 Argon（优惠价） | $2.00 | $0.10 | $10.00 | **$12.00** | [来源](https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud) |
-| 60 | OpenAI | GPT-6.1 Sol | $2.00 | $0.10 | $10.00 | **$12.00** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 61 | OpenAI | GPT-6.2 Sol | $2.00 | $0.10 | $10.00 | **$12.00** | [来源](https://developers.openai.com/api/docs/models/gpt-6.2-sol) |
-| 62 | Anthropic | Claude Sonnet 5 | $2.00 | $0.20 | $10.00 | **$12.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 63 | OpenAI | GPT-6 Sol | $2.00 | $0.20 | $10.00 | **$12.00** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 64 | Kimi | Kimi K3.1 Pro | $2.00 | $0.20 | $10.00 | **$12.00** | [来源](https://platform.kimi.ai/) |
-| 65 | Google | Gemini 3.1 Pro Preview | $2.00 | $0.20 | $12.00 | **$14.00** | [来源](https://ai.google.dev/gemini-api/docs/pricing) |
-| 66 | OpenAI | GPT-5.6 Terra | $2.00 | $0.20 | $12.00 | **$14.00** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 67 | OpenAI | GPT-5.4 | $2.50 | $0.25 | $15.00 | **$17.50** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 68 | Anthropic | Claude Sonnet 4.6 | $3.00 | $0.30 | $15.00 | **$18.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 69 | Kimi | Kimi K3 | $3.00 | $0.30 | $15.00 | **$18.00** | [来源](https://www.kimi.com/) |
-| 70 | Anthropic | Claude Opus 5.5 | $4.00 | $0.20 | $20.00 | **$24.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 71 | Google | Gemini 4 Argon（原价） | $4.00 | $0.20 | $20.00 | **$24.00** | [来源](https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud) |
-| 72 | Google | Gemini 4 Carbon | $4.00 | $0.20 | $20.00 | **$24.00** | [来源](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/) |
-| 73 | Kimi | Kimi K3.1 Pro Highspeed | $4.00 | $0.20 | $20.00 | **$24.00** | [来源](https://platform.kimi.ai/) |
-| 74 | Meta | Muse Wonder | $4.00 | $0.20 | $20.00 | **$24.00** | [来源](https://dev.meta.ai/models/muse-wonder) |
-| 75 | OpenAI | GPT-5.6 Sol（优惠价） | $4.00 | $0.40 | $20.00 | **$24.00** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 76 | Anthropic | Claude Opus 4.7/4.8/5 | $5.00 | $0.50 | $25.00 | **$30.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 77 | OpenAI | GPT-5.5 | $5.00 | $0.50 | $30.00 | **$35.00** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 78 | OpenAI | GPT-5.6 Sol（原价） | $5.00 | $0.50 | $30.00 | **$35.00** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 79 | Anthropic | Claude Fable 5.2 | $8.00 | $0.20 | $40.00 | **$48.00** | [来源](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2) |
-| 80 | OpenAI | GPT-6.2 Astra | $8.00 | $0.40 | $40.00 | **$48.00** | [来源](https://developers.openai.com/api/docs/models/gpt-6.2-astra) |
-| 81 | OpenAI | GPT-6.3 Astra | $8.00 | $0.40 | $40.00 | **$48.00** | [来源](https://developers.openai.com/api/docs/models/gpt-6.3-astra) |
-| 82 | Anthropic | Claude Fable 5.1 | $10.00 | $0.25 | $50.00 | **$60.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 83 | Anthropic | Claude Fable 5 | $10.00 | $1.00 | $50.00 | **$60.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
-| 84 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [来源](https://developers.openai.com/api/docs/pricing) |
-| 85 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 4 | Tencent / OpenRouter | Hy4.1 Flash | $0.07 | $0.003 | $0.281 | **$0.351** | [来源](https://openrouter.ai/tencent/hy4.1-flash) |
+| 5 | Mistral | Mistral 5 Nano | $0.105 | $0.0125 | $0.30 | **$0.405** | [来源](https://docs.mistral.ai/inference/pricing?currency=usd) |
+| 6 | Meta | Muse Ember 1.1 | $0.07 | $0.002 | $0.35 | **$0.42** | [来源](https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1) |
+| 7 | Qwen | Qwen3.5 Flash | $0.10 | — | $0.40 | **$0.50** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
+| 8 | Meta | Muse Ember 1.0 | $0.10 | $0.004 | $0.50 | **$0.60** | [来源](https://dev.meta.ai/docs/pricing-rate-limits) |
+| 9 | Anthropic | Claude Haiku 5.5 | $0.10 | $0.01 | $0.50 | **$0.60** | [来源](https://platform.claude.com/docs/en/models/haiku-5-5/overview) |
+| 10 | OpenAI | GPT-6 Luna | $0.10 | $0.01 | $0.50 | **$0.60** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 11 | Qwen | Qwen3.8 Flash | $0.15 | — | $0.47 | **$0.62** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
+| 12 | GLM / Z.AI | GLM-5.3-Flash | $0.15 | $0.03 | $0.50 | **$0.65** | [来源](https://docs.z.ai/guides/overview/pricing) |
+| 13 | DeepSeek | DeepSeek V4.1 Flash 1214 — Off-peak | $0.15 | $0.003 | $0.60 | **$0.75** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 14 | MiniMax | MiniMax M3.1 Flash | $0.15 | $0.015 | $0.60 | **$0.75** | [来源](https://www.minimax.io/blog/minimax-m31f) |
+| 15 | Mistral | Mistral Small 4 | $0.15 | $0.015 | $0.60 | **$0.75** | [来源](https://docs.mistral.ai/models/mistral-small-4-0-26-03) |
+| 16 | Mistral | Mistral 5 Flash | $0.21 | $0.025 | $0.60 | **$0.81** | [来源](https://docs.mistral.ai/inference/pricing?currency=usd) |
+| 17 | OpenAI | GPT-5.6 Luna | $0.20 | $0.02 | $1.20 | **$1.40** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 18 | Meta / OpenRouter | Muse Glimmer 30B | $0.30 | $0.04 | $1.10 | **$1.40** | [来源](https://openrouter.ai/meta/muse-glimmer-30b) |
+| 19 | OpenAI | GPT-5.4 nano | $0.20 | $0.02 | $1.25 | **$1.45** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 20 | DeepSeek | DeepSeek V4.1 Flash 1214 — Peak | $0.30 | $0.006 | $1.20 | **$1.50** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 21 | Kimi | Kimi K3.2 Flash | $0.30 | $0.006 | $1.20 | **$1.50** | [来源](https://www.kimi.com/en/blog/kimi-k3-2-flash) |
+| 22 | Meta / OpenRouter | Muse Glimmer 1.5 | $0.30 | $0.04 | $1.20 | **$1.50** | [来源](https://openrouter.ai/meta/muse-glimmer-1.5) |
+| 23 | MiniMax | MiniMax M2.7 | $0.30 | $0.06 | $1.20 | **$1.50** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
+| 24 | MiniMax | MiniMax M3 | $0.30 | $0.06 | $1.20 | **$1.50** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
+| 25 | Qwen | Qwen3.7 Plus (Promo) | $0.32 | — | $1.28 | **$1.60** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
+| 26 | Google | Gemini 3.1 Flash-Lite | $0.25 | $0.025 | $1.50 | **$1.75** | [来源](https://ai.google.dev/gemini-api/docs/pricing) |
+| 27 | Qwen | Qwen3.6 Flash | $0.25 | — | $1.50 | **$1.75** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
+| 28 | Qwen | Qwen3.7 Plus (Regular Price) | $0.40 | — | $1.60 | **$2.00** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
+| 29 | MiniMax | MiniMax M3 — Priority | $0.45 | $0.09 | $1.80 | **$2.25** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
+| 30 | DeepSeek | DeepSeek V4 Pro — Off-peak | $0.66 | $0.022 | $1.98 | **$2.64** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 31 | Google | Gemini 3.5 Flash-Lite | $0.30 | $0.03 | $2.50 | **$2.80** | [来源](https://ai.google.dev/gemini-api/docs/pricing) |
+| 32 | Mistral | Mistral Large 4 | $0.70 | $0.07 | $2.10 | **$2.80** | [来源](https://docs.mistral.ai/models/mistral-large-4-0) |
+| 33 | Qwen | Qwen3.5 Plus | $0.40 | — | $2.40 | **$2.80** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
+| 34 | MiniMax | MiniMax M2.7 Highspeed | $0.60 | $0.06 | $2.40 | **$3.00** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
+| 35 | xAI | Grok Build 0.1 | $1.00 | $0.20 | $2.00 | **$3.00** | [来源](https://docs.x.ai/developers/pricing) |
+| 36 | Tencent / OpenRouter | Hy4 | $0.834 | $0.042 | $2.501 | **$3.335** | [来源](https://openrouter.ai/tencent/hy4) |
+| 37 | Qwen | Qwen3.6 Plus | $0.50 | — | $3.00 | **$3.50** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
+| 38 | xAI | Grok 4.20/4.3 | $1.25 | $0.20 | $2.50 | **$3.75** | [来源](https://docs.x.ai/developers/pricing) |
+| 39 | MiniMax | MiniMax M4 | $0.80 | $0.05 | $3.10 | **$3.90** | [来源](https://platform.minimax.io/docs/guides/pricing-paygo) |
+| 40 | GLM / Z.AI | GLM-5 | $1.00 | $0.20 | $3.20 | **$4.20** | [来源](https://docs.z.ai/guides/overview/pricing) |
+| 41 | Google | Gemini 3.6/3.8 Flash (Promo) | $0.75 | $0.075 | $3.75 | **$4.50** | [来源](https://ai.google.dev/gemini-api/docs/pricing) |
+| 42 | Kimi | Kimi K2.6 | $0.95 | $0.16 | $4.00 | **$4.95** | [来源](https://www.kimi.com/) |
+| 43 | Kimi | Kimi K2.7 Code | $0.95 | $0.19 | $4.00 | **$4.95** | [来源](https://www.kimi.com/) |
+| 44 | GLM / Z.AI | GLM-5-Turbo | $1.20 | $0.24 | $4.00 | **$5.20** | [来源](https://docs.z.ai/guides/overview/pricing) |
+| 45 | OpenAI | GPT-5.4 mini | $0.75 | $0.075 | $4.50 | **$5.25** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 46 | DeepSeek | DeepSeek V4 Pro — Peak | $1.32 | $0.044 | $3.96 | **$5.28** | [来源](https://api-docs.deepseek.com/quick_start/pricing/) |
+| 47 | Meta / OpenRouter | Muse Spark 1.1/1.2/1.3 | $1.25 | $0.15 | $4.25 | **$5.50** | [来源](https://openrouter.ai/meta/muse-spark-1.3) |
+| 48 | Meta / OpenRouter | Muse Spark Open | $1.25 | $0.15 | $4.25 | **$5.50** | [来源](https://openrouter.ai/meta/muse-spark-open) |
+| 49 | GLM / Z.AI | GLM-5.1 | $1.40 | $0.26 | $4.40 | **$5.80** | [来源](https://docs.z.ai/guides/overview/pricing) |
+| 50 | GLM / Z.AI | GLM-5.2/5.3 | $1.40 | $0.26 | $4.40 | **$5.80** | [来源](https://docs.z.ai/guides/overview/pricing) |
+| 51 | GLM / Z.AI | GLM-5.4 | $1.40 | $0.26 | $4.40 | **$5.80** | [来源](https://docs.z.ai/guides/overview/pricing) |
+| 52 | OpenAI | GPT-6.1 Terra | $1.00 | $0.05 | $5.00 | **$6.00** | [来源](https://developers.openai.com/api/docs/models/gpt-6.1-terra) |
+| 53 | xAI | Grok 4.5 | $2.00 | $0.30 | $6.00 | **$8.00** | [来源](https://docs.x.ai/developers/pricing) |
+| 54 | xAI | Grok 4.6 | $2.00 | $0.50 | $6.00 | **$8.00** | [来源](https://docs.x.ai/developers/pricing) |
+| 55 | xAI | Grok 4.7 | $2.00 | $0.50 | $6.00 | **$8.00** | [来源](https://docs.x.ai/developers/pricing) |
+| 56 | Qwen | Qwen3.8 Max | $2.00 | — | $6.00 | **$8.00** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
+| 57 | Google | Gemini Helium | $1.50 | $0.075 | $7.50 | **$9.00** | [来源](https://ai.google.dev/gemini-api/docs/pricing#gemini-helium) |
+| 58 | Google | Gemini 3.6/3.8 Flash (Regular Price) | $1.50 | $0.15 | $7.50 | **$9.00** | [来源](https://ai.google.dev/gemini-api/docs/pricing) |
+| 59 | Mistral | Mistral Medium 3.5 | $1.50 | $0.15 | $7.50 | **$9.00** | [来源](https://docs.mistral.ai/models/) |
+| 60 | Kimi | Kimi K2.7 Code Highspeed | $1.90 | $0.38 | $8.00 | **$9.90** | [来源](https://www.kimi.com/) |
+| 61 | Qwen | Qwen3.7 Max | $2.50 | — | $7.50 | **$10.00** | [来源](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
+| 62 | Anthropic | Claude Sonnet 5.5 | $2.00 | $0.10 | $10.00 | **$12.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 63 | Anthropic | Claude Sonnet 5.6 | $2.00 | $0.10 | $10.00 | **$12.00** | [来源](https://platform.claude.com/docs/en/models/sonnet-5-6/overview) |
+| 64 | Google | Gemini 4 Argon (Promo) | $2.00 | $0.10 | $10.00 | **$12.00** | [来源](https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud) |
+| 65 | OpenAI | GPT-6.1 Sol | $2.00 | $0.10 | $10.00 | **$12.00** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 66 | OpenAI | GPT-6.2 Sol | $2.00 | $0.10 | $10.00 | **$12.00** | [来源](https://developers.openai.com/api/docs/models/gpt-6.2-sol) |
+| 67 | Anthropic | Claude Sonnet 5 | $2.00 | $0.20 | $10.00 | **$12.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 68 | OpenAI | GPT-6 Sol | $2.00 | $0.20 | $10.00 | **$12.00** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 69 | Kimi | Kimi K3.1 Pro | $2.00 | $0.20 | $10.00 | **$12.00** | [来源](https://platform.kimi.ai/) |
+| 70 | Google | Gemini 3.1 Pro Preview | $2.00 | $0.20 | $12.00 | **$14.00** | [来源](https://ai.google.dev/gemini-api/docs/pricing) |
+| 71 | OpenAI | GPT-5.6 Terra | $2.00 | $0.20 | $12.00 | **$14.00** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 72 | OpenAI | GPT-5.4 | $2.50 | $0.25 | $15.00 | **$17.50** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 73 | Anthropic | Claude Sonnet 4.6 | $3.00 | $0.30 | $15.00 | **$18.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 74 | Kimi | Kimi K3 | $3.00 | $0.30 | $15.00 | **$18.00** | [来源](https://www.kimi.com/) |
+| 75 | Anthropic | Claude Opus 5.5 | $4.00 | $0.20 | $20.00 | **$24.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 76 | Anthropic | Claude Opus 5.6 | $4.00 | $0.20 | $20.00 | **$24.00** | [来源](https://platform.claude.com/docs/en/models/opus-5-6/overview) |
+| 77 | Google | Gemini 4 Argon (Regular Price) | $4.00 | $0.20 | $20.00 | **$24.00** | [来源](https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud) |
+| 78 | Google | Gemini 4 Carbon | $4.00 | $0.20 | $20.00 | **$24.00** | [来源](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/) |
+| 79 | Kimi | Kimi K3.1 Pro Highspeed | $4.00 | $0.20 | $20.00 | **$24.00** | [来源](https://platform.kimi.ai/) |
+| 80 | Meta | Muse Wonder | $4.00 | $0.20 | $20.00 | **$24.00** | [来源](https://dev.meta.ai/models/muse-wonder) |
+| 81 | OpenAI | GPT-5.6 Sol (Promo) | $4.00 | $0.40 | $20.00 | **$24.00** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 82 | Anthropic | Claude Opus 4.7/4.8/5 | $5.00 | $0.50 | $25.00 | **$30.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 83 | OpenAI | GPT-5.5 | $5.00 | $0.50 | $30.00 | **$35.00** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 84 | OpenAI | GPT-5.6 Sol (Regular Price) | $5.00 | $0.50 | $30.00 | **$35.00** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 85 | Anthropic | Claude Fable 5.2 | $8.00 | $0.20 | $40.00 | **$48.00** | [来源](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2) |
+| 86 | OpenAI | GPT-6.2 Astra | $8.00 | $0.40 | $40.00 | **$48.00** | [来源](https://developers.openai.com/api/docs/models/gpt-6.2-astra) |
+| 87 | OpenAI | GPT-6.3 Astra | $8.00 | $0.40 | $40.00 | **$48.00** | [来源](https://developers.openai.com/api/docs/models/gpt-6.3-astra) |
+| 88 | Anthropic | Claude Fable 5.1 | $10.00 | $0.25 | $50.00 | **$60.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 89 | Anthropic | Claude Fable 5 | $10.00 | $1.00 | $50.00 | **$60.00** | [来源](https://platform.claude.com/docs/en/about-claude/pricing) |
+| 90 | OpenAI | GPT-6 Astra | $10.00 | $1.00 | $50.00 | **$60.00** | [来源](https://developers.openai.com/api/docs/pricing) |
+| 91 | OpenAI | GPT-5.4/5.5 Pro | $30.00 | — | $180.00 | **$210.00** | [来源](https://developers.openai.com/api/docs/pricing) |
 
 > **DeepSeek 峰谷价格：** 高峰时段为中国工作日（周一至周五，中国法定节假日除外）UTC **01:00–04:00** 和 **06:00–10:00**，其他时段为低峰。DeepSeek V4.1 Flash 1214 的低峰价为输入 **$0.15** / 缓存输入 **$0.003** / 输出 **$0.60**；高峰价分别为 **$0.30 / $0.006 / $1.20**（单位均为美元/百万 Token）。V4 Pro 的峰谷价格见上表。
 
