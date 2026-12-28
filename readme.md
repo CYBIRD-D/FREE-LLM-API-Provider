@@ -587,6 +587,16 @@ https://www.ibm.com/products/watsonx-ai/pricing
 -----------
 
 
+### Seb AI
+
+Free AI chat with no sign-up, trained by Seb AI Inc. Free models: S1 Mini, S1, S1 Pro, S2, Coder and S3. Premium models: S4 and S4.1. Tools and reasoning are supported.
+
+https://sebaioffical.lovable.app
+
+API base: `https://sebaioffical.lovable.app/api/sebaiapi` (Bearer / X-API-Key, JSON)
+
+---
+
 ### Scaleway (1M free token/per account-no refresh)
 https://www.scaleway.com/en/docs/generative-apis/faq/#how-does-the-free-tier-work
 
