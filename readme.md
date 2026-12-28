@@ -89,13 +89,13 @@ You may also want to read my other posts:
 AMD Radeon Cloud Token Factory and Index-Translate are intentionally listed in both Global and CN sections because they serve users in mainland China and overseas. Each pair refers to the same service and quota rules; access remains subject to account and network conditions.
 
 ### InferDex
-> Last checked: **2026-12-27**   
+> Last checked: **2026-12-28**   
 > **Open LLM inference marketplace & unified API gateway with permanent free 1M-context models**
 
 - **Official links:** [Website](https://inferdex.dev) · [Sign up](https://inferdex.dev/signup) · [Models](https://inferdex.dev/models) · [Documentation](https://inferdex.dev/docs)
 - **Base URL:** `https://inferdex.dev/v1` (OpenAI, Anthropic, and Gemini compatible)
 - **Requirements:** Email verification only, no credit card required for free models
-- **Permanent free models:** `inferdex/muse-glimmer-1.5:free`, `inferdex/muse-ember-1.1:free` (1M context, 65K max output; 100M tokens/day, 1 concurrent request; 3 concurrent after $5 deposit)
+- **Permanent free models:** `inferdex/muse-ember-1.1:free` (1M context, 65K max output; 100M tokens/day, 1 concurrent request; 3 concurrent after $5 deposit)
 
 ### AMD Radeon Cloud Token Factory (China site)
 > Last checked: **2026-12-10**   
